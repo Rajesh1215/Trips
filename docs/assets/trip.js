@@ -55,12 +55,12 @@ if(map){
  tiles.on('tileerror',()=>{if(!$('#canvas .leaflet-tile-loaded'))$('#mapnotice').hidden=false})
  tiles.on('tileload',()=>$('#mapnotice').hidden=true).addTo(map)
 } else {$('#mapnotice').hidden=false;$('#canvas').hidden=true}
-places.push(['RR Bros scooter rental',13.34484,74.73814,0,'Approximate Karavali Junction pickup. Confirm the pin and return deadline.','RR Bros Bike Rental Udupi'])
+places.push(['Malpe Beach Riders',13.36197,74.69753,0,'Bhagyashree Tea Stall, main beach entrance. Approximate pin. Confirm the handover point and rate for three scooters.','Bhagyashree Tea Stall Malpe Beach Udupi'])
 const adventureDay=()=>sat==='trek'?2:3
 const coastDay=()=>5-adventureDay()
 function itinerary(d){
- if(d===1)return ['station','rental','hotel','ferry','island','beach',sat==='trek'?'rental':'hotel']
- if(d===coastDay())return ['hotel','temple','beach','walk','harbour','delta','bridge',...(d===2?['kapu']:[]),'rental',...(d===3?['station']:[])]
+ if(d===1)return ['station','hotel','ferry','island','beach','hotel']
+ if(d===coastDay())return ['hotel','rental','temple','beach','walk','harbour','delta','bridge',...(d===2?['kapu']:[]),'rental',...(d===3?['station']:[])]
  if(sat==='trek')return ['hotel','hidlu','summit','kollur','hotel']
  return ['hotel',...(sat?[sat==='tinton'?'resort':sat]:['kudlu','arbi','resort']),'station']
 }
@@ -70,7 +70,7 @@ function route(d){
 const ids=['station','hotel','temple','beach','kapu','kudlu','arbi','hidlu','summit','kollur','resort','ferry','island','harbour','walk','delta','bridge','rental']
 // One-way road estimates from Udupi railway station. Off-road legs are labelled separately.
 const stationKm={
- station:'0 km',hotel:'~10–11 km',rental:'4.8 km',temple:'3.7 km',beach:'10.6 km',
+ station:'0 km',hotel:'~10–11 km',rental:'~10.6 km',temple:'3.7 km',beach:'10.6 km',
  ferry:'9.6–10.6 km',island:'9.6–10.6 km + ferry',kapu:'21.5 km',walk:'9.6 km',
  harbour:'9 km',delta:'19.5 km',bridge:'13.9 km',resort:'45.5–47.5 km',arbi:'6.4 km',
  kudlu:'51 km + walk',hidlu:'95.6 km to Nittur + trek',summit:'95.6 km to Nittur + trek',kollur:'73.4 km'
@@ -87,9 +87,8 @@ const byId=Object.fromEntries(ids.map((id,i)=>[id,places[i]]))
 const dayLabels=['','Friday','Saturday','Sunday']
 const detail={
  '1.1':'Noon planning time. Scheduled arrival is 10:40 am.',
- '1.2':'Pick up scooters on the way or after the ferry if late.',
- '1.3':'Drop bags at the Malpe homestay.',
- '1.7':'Dinner and rest. Return scooters tonight if trekking tomorrow.',
+ '1.2':'Take autos straight to the stay. Drop bags and confirm the jetty.',
+ '1.6':'Walk back after dinner near the beach.',
  '3.1':'Check out and arrange secure storage before leaving Malpe.'
 }
 let stops=[],focusStop=null
@@ -174,8 +173,8 @@ function redraw(){
   for(const [id,number] of route(d)){
    const [name,lat,lng,,desc,query,key]=byId[id]
    if(key && sat && key!==sat)continue
-   const title=id==='hotel'&&number>3?'Return to Malpe stay':name
-   const extra=d===3&&id==='station'?'Arrive by 7:40 pm. Train at 9:04 pm.':d===2&&id==='hotel'?'Leave the big bags in your room.':null
+   const title=id==='rental'?(number===2?'Pick up scooters · Malpe Beach Riders':'Return scooters · Malpe Beach Riders'):id==='hotel'&&number>3?'Return to Malpe stay':name
+   const extra=d===3&&id==='hotel'&&sat==='trek'?'Check out and confirm secure bag storage until 5 pm.':d===3&&id==='station'?'Arrive by 7:40 pm. Train at 9:04 pm.':d===2&&id==='hotel'?'Leave the big bags in your room.':null
    const label=dayLabels[d]+' '+number+' · '+title
    group.append(new Option(number+' · '+title+' · '+stationKm[id],String(stops.length)))
    stops.push({key,id,point:[lat,lng],d,number,label,desc:extra||detail[d+'.'+number]||desc,query})
@@ -205,7 +204,8 @@ function stopButton(d,n,key,label=''){
 const coast=$('#coast'),adventure=$('#adventure'),train=$('.trainhome')
 const coastIntro=coast.querySelector('p'),normalIntro=coastIntro.innerHTML
 const coastRows=Array.from(coast.querySelectorAll('tbody tr'))
-const lastCell=coastRows[8].innerHTML
+const kapuRow=coastRows.at(-2),returnRow=coastRows.at(-1)
+const lastCell=returnRow.innerHTML
 const notes=Array.from(coast.querySelectorAll(':scope >p'))
 const routeLabels={kudlu:['Kudlu Theertha'],arbi:['Arbi Falls'],trek:['Hidlumane','Summit','Kollur'],tinton:['Tinton']}
 function schedule(){
@@ -217,11 +217,11 @@ function schedule(){
  $('#friday .next').textContent=trek?'Saturday trek →':'Coastal day →'
  const intro=adventure.querySelector('p')
  intro.hidden=trek
- coastIntro.innerHTML=trek?'Check out, leave bags securely, and rehire scooters. Skip Kapu to protect the return train.':normalIntro
+ coastIntro.innerHTML=trek?'Check out and arrange bag storage at the stay until 5 pm. Rent scooters only today. Skip Kapu to protect the return train.':normalIntro
  notes.at(-1).hidden=!!sat
- coastRows[7].hidden=trek
- coastRows[8].innerHTML=trek?'<td>5:00 pm</td><td>Return scooters, collect bags and follow the train plan below.</td>':lastCell
- $('#friday tbody tr:last-child td:last-child').textContent=trek?'Return scooters by 7 pm and sleep early before the trek.':'Dinner near Malpe Beach. Park the scooters securely at the stay.'
+ kapuRow.hidden=trek
+ returnRow.innerHTML=trek?'<td>5:00 pm</td><td>Return scooters at Malpe Beach, collect bags and take autos to the station.</td>':lastCell
+ $('#friday tbody tr:last-child td:last-child').textContent=trek?'Walk back after dinner and sleep early before the trek.':'Dinner near Malpe Beach. Walk back to the stay.'
  all('.timetablePin,.routeLine,.timeKm').forEach(b=>b.remove())
  for(const [d,rows] of [[1,all('#friday tbody tr')],[cd,coastRows.filter(r=>!r.hidden)]]){
   const order=itinerary(d)
@@ -264,8 +264,8 @@ function link(){
 // Per-person allowances, in rupees. Shared costs have already been divided by five.
 const travelOut = {'Sleeper to Udupi':500,'Home to Bengaluru station':75}
 const travelBack = {'Sleeper to Bengaluru':500,'Bengaluru station to home':75}
-const firstDay = {'Scooters':360,'Fuel, helmets and transfers':240,'Island ferry':500,'Parasailing':1500,'Meals and water':500,'Extras':100}
-const coastCosts = {'Scooters':360,'Fuel, helmets and local rides':200,'Kayaking':300}
+const firstDay = {'Autos to Malpe and local rides':240,'Island ferry':500,'Parasailing':1500,'Meals and water':500,'Extras':100}
+const coastCosts = {'Malpe scooters · 1 day':360,'Fuel, helmets and local rides':200,'Kayaking':300}
 const secondNight = {'Meals and water':550,'Entry and extras':100}
 const lastDay = {'Station transfer':140,'Bag storage and extras':130}
 const adventures = {
@@ -363,7 +363,7 @@ function update(){
  for(let i=1;i<=3;i++) $('#'+names[i]).hidden=day!=='all'&&day!==String(i)
  $('#area').textContent=day==='all'?'All three days':day==='1'?'St Mary’s Island & Malpe':Number(day)===adventureDay()?name:sat==='trek'?'Delta Point & backwaters':'Backwaters & Kapu'
  $('#read').textContent=day==='all'?'Full itinerary':'Day '+day+' plan'
- $('#first').textContent=day==='all'?'Start at Udupi station. Numbers restart each day.':day==='1'?'First stop · Udupi station at noon':day==='2'?'Start at Golden Beach · '+(sat==='trek'?'4:15 am':'7:00 am'):'Check out before leaving. Train at 9:04 pm.'
+ $('#first').textContent=day==='all'?'Start at Udupi station. Numbers restart each day.':day==='1'?'First stop · Udupi station at noon':day==='2'?'Start at Golden Beach · '+(sat==='trek'?'4:15 am':'6:30 am'):'Check out before leaving. Train at 9:04 pm.'
  $('#status').textContent=''
  all('.legend span').forEach((s,i)=>s.hidden=day!=='all'&&day!==String(i+1))
  const url=new URL(link())
