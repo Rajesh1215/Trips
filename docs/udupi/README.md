@@ -17,7 +17,7 @@ These are one-way road estimates from the station. Each row starts at the same p
 | Stop | From the station |
 | --- | --- |
 | Sri Krishna Matha and Car Street | 3.7 km |
-| Malpe stay area | 10.6 km to the main beach, exact address pending |
+| [Golden Beach Homestay](https://mapcarta.com/N11496844069) · provisional | About 10–11 km. Confirm the pin with the host. |
 | RR Bros scooter rental area | 4.8 km |
 | Arbi Falls area | 6.4 km |
 | Malpe harbour | 9 km |
@@ -44,7 +44,7 @@ Estimates use [OSRM](https://project-osrm.org/) and [© OpenStreetMap contributo
 | --- | --- |
 | Noon | Meet at [Udupi station](https://www.google.com/maps/search/?api=1&query=Udupi+railway+station+Indrali). Scheduled arrival is 10:40 am. If on time, start earlier. Eat on the train or pick up lunch to go. |
 | 12:25 pm | Drivers collect three scooters at [RR Bros, Udupi](https://ezrental.in/). Others take bags by auto to Malpe. If late, all take autos and collect scooters later. |
-| 1:00 pm | Meet at the homestay in the [Malpe Beach area](https://www.google.com/maps/search/?api=1&query=homestays+near+Malpe+Beach+Udupi). Confirm early bag drop and the launch point. The map pin marks the beach until booked. |
+| 1:00 pm | Meet at [Golden Beach Homestay](https://beachcounty.in/golden-beach/) in Malpe (provisional). Confirm the pin, bag drop and ferry launch. |
 | 1:45 pm | Check in at the confirmed [Malpe launch](https://www.google.com/maps/search/?api=1&query=Malpe+Beach+St+Marys+Island+Boating). Ask when all five can sail and return. |
 | 2:00 pm | Aim for [St Mary’s Island](https://www.stmarysmalpe.com/about). Allow about two hours on the round trip plus queues. See the basalt columns and shell beach. |
 | 4:30 pm | Back at [Malpe Beach](https://www.google.com/maps/search/?api=1&query=Malpe+Beach+Udupi). If the queue allows, try [parasailing](https://karnatakatourism.org/en/attractions/malpe-beach/). Otherwise save it for the coastal morning. Enjoy sunset here. |
@@ -114,7 +114,7 @@ Estimates use [OSRM](https://project-osrm.org/) and [© OpenStreetMap contributo
 
 ### Malpe homestay
 
-Aim for a home within 2 km of Malpe Beach for 1–3 January. The ₹6,000 target covers five adults and both nights, including fees. No stay is booked. Confirm bedding, bag drop and transport from the exact address. At the ₹8,000 limit the trip costs ₹400 more per person.
+Our first choice for 1–3 January is the 1BHK at Golden Beach, Malpe. Verify the charge for the fifth bed and compare cheaper options within 2 km of Malpe Beach. The ₹6,000 target covers five adults and both nights, including fees. No stay is booked. Confirm bedding, bag drop and transport from the exact address. At the ₹8,000 limit the trip costs ₹400 more per person.
 
 ### Five-part trip budget
 
@@ -141,7 +141,7 @@ These are estimates for five. Pick one adventure below and pay only for activiti
 | Shared itinerary | Each | All five |
 | --- | ---: | ---: |
 | Two sleeper trains | ₹1,000 | ₹5,000 |
-| Malpe homestay · 2 nights | ₹1,200 | ₹6,000 |
+| Golden Beach · 2 nights | ₹1,200 | ₹6,000 |
 | 3 scooters × 2 days | ₹720 | ₹3,600 |
 | Fuel, helmets and transfers | ₹580 | ₹2,900 |
 | St Mary’s return boat | ₹500 | ₹2,500 |

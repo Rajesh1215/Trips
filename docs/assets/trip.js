@@ -30,7 +30,7 @@ all('.choices').forEach(el => el.innerHTML=choiceHTML)
 const colors=['#2a3441','#087969','#b84717','#374ec2']
 const places=[
  ['Udupi railway station',13.33609,74.77075,0,'Plan for noon Friday. Return Sunday by 7:40 pm.','Udupi railway station Indrali'],
- ['Malpe stay area',13.36197,74.69753,0,'Beach reference only. Confirm the homestay address and bag drop before travel.','Homestays near Malpe Beach Udupi'],
+ ['Golden Beach Homestay · provisional',13.35891,74.6985,0,'Check the full rate for five adults, including any extra bed.','Golden Beach Homestay Malpe Beach Road Udupi'],
  ['Sri Krishna Matha',13.34118,74.75201,1,'Morning visit and breakfast on Car Street.','Sri Krishna Matha Udupi'],
  ['Malpe Beach',13.36197,74.69753,1,'Try parasailing if the operator approves a no-dip flight.','Malpe Beach Udupi'],
  ['Kapu Lighthouse',13.22392,74.73682,1,'Aim for 4:45 pm at the tower. Leave by 6 pm for scooter return.','Kaup Lighthouse Karnataka'],
@@ -70,13 +70,13 @@ function route(d){
 const ids=['station','hotel','temple','beach','kapu','kudlu','arbi','hidlu','summit','kollur','resort','ferry','island','harbour','walk','delta','bridge','rental']
 // One-way road estimates from Udupi railway station. Off-road legs are labelled separately.
 const stationKm={
- station:'0 km',hotel:'10.6 km to beach',rental:'4.8 km',temple:'3.7 km',beach:'10.6 km',
+ station:'0 km',hotel:'~10–11 km',rental:'4.8 km',temple:'3.7 km',beach:'10.6 km',
  ferry:'9.6–10.6 km',island:'9.6–10.6 km + ferry',kapu:'21.5 km',walk:'9.6 km',
  harbour:'9 km',delta:'19.5 km',bridge:'13.9 km',resort:'45.5–47.5 km',arbi:'6.4 km',
  kudlu:'51 km + walk',hidlu:'95.6 km to Nittur + trek',summit:'95.6 km to Nittur + trek',kollur:'73.4 km'
 }
 const accessNotes={
- hotel:'The pin marks Malpe Beach. The stay address is unconfirmed.',
+ hotel:'Approximate map location. Confirm the host’s pin before travel.',
  island:'Road to the Malpe launch, then a boat. Confirm the jetty.',
  ferry:'Distance depends on which Malpe jetty is operating.',
  kudlu:'Road estimate to the approach only. Confirm the forest gate and trail.',
@@ -244,7 +244,7 @@ function schedule(){
    view.onclick=()=>{sat='trek';day='2';update();$('#map').scrollIntoView()}
    row.append(view)
   }else{
-   ;['Malpe stay',...labels].forEach((label,i)=>row.append(stopButton(ad,i+1,key,label)))
+   ;['Golden Beach',...labels].forEach((label,i)=>row.append(stopButton(ad,i+1,key,label)))
   }
   $('.outing[data-plan="'+key+'"] h4').after(row)
  }
@@ -363,7 +363,7 @@ function update(){
  for(let i=1;i<=3;i++) $('#'+names[i]).hidden=day!=='all'&&day!==String(i)
  $('#area').textContent=day==='all'?'All three days':day==='1'?'St Mary’s Island & Malpe':Number(day)===adventureDay()?name:sat==='trek'?'Delta Point & backwaters':'Backwaters & Kapu'
  $('#read').textContent=day==='all'?'Full itinerary':'Day '+day+' plan'
- $('#first').textContent=day==='all'?'Start at Udupi station. Numbers restart each day.':day==='1'?'First stop · Udupi station at noon':day==='2'?'Start at Malpe · '+(sat==='trek'?'4:15 am':'7:00 am'):'Check out before leaving. Train at 9:04 pm.'
+ $('#first').textContent=day==='all'?'Start at Udupi station. Numbers restart each day.':day==='1'?'First stop · Udupi station at noon':day==='2'?'Start at Golden Beach · '+(sat==='trek'?'4:15 am':'7:00 am'):'Check out before leaving. Train at 9:04 pm.'
  $('#status').textContent=''
  all('.legend span').forEach((s,i)=>s.hidden=day!=='all'&&day!==String(i+1))
  const url=new URL(link())
