@@ -244,3 +244,14 @@ select{display:block;width:100%;min-width:0;font-size:16px;margin:5px 0}
  #budget .printBudget td,#budget .printBudget th{padding:7px 5px}
  #budget .printBudget p,#budget .expenses>p{margin:11px 0;font-size:13.5px;line-height:1.4}
 }
+
+.stayChoice{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:9px 0;padding:10px 12px;background:#eff5f1;border-radius:12px;font-size:15px}
+.stayChoice small{display:block;font-size:12px;font-weight:500;line-height:1.45}
+.stayBtns{display:flex;gap:6px}
+.stayBtns button{flex:1;min-width:86px;font-size:15px;line-height:1.25;padding:6px 10px}
+.staySplit{display:block;color:#075951;margin-bottom:4px}
+.stayLinks{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px;font-weight:600}
+@media screen and (max-width:470px){
+ .stayBtns{width:100%}
+ .stayChoice{padding:9px 10px}
+}

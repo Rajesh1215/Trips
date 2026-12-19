@@ -3,12 +3,13 @@
 const $ = s => document.querySelector(s)
 const all = s => Array.from(document.querySelectorAll(s))
 const params = new URLSearchParams(location.search)
+let stay = params.get('stay')==='8000' ? 8000 : 6000
 const names = ['all','friday','saturday','sunday']
 const variants = {
-  kudlu:['Kudlu Theertha',8270,'7 am to 4:30 pm'],
-  arbi:['Arbi Falls',7670,'8:30 am to noon'],
-  trek:['Kodachadri via Hidlumane',10182,'4:15 am to 9 pm'],
-  tinton:['Tinton',9320,'7:15 am to 6:45 pm']
+  kudlu:['Kudlu Theertha','7 am to 4:30 pm'],
+  arbi:['Arbi Falls','8:30 am to noon'],
+  trek:['Kodachadri via Hidlumane','4:15 am to 9 pm'],
+  tinton:['Tinton','7:15 am to 6:45 pm']
 }
 const rupees = n => '₹'+n.toLocaleString('en-IN')
 const validDays = ['all','1','2','3']
@@ -29,7 +30,7 @@ all('.choices').forEach(el => el.innerHTML=choiceHTML)
 const colors=['#2a3441','#087969','#b84717','#374ec2']
 const places=[
  ['Udupi railway station',13.33609,74.77075,0,'Plan for noon Friday. Return Sunday by 7:40 pm.','Udupi railway station Indrali'],
- ['Hotel Bhavani',13.3401454,74.7496898,0,'Confirm both nights and noon check-in.','Hotel Bhavani Boarding and Lodging Maruthi Veethika Udupi'],
+ ['Malpe stay area',13.36197,74.69753,0,'Beach reference only. Confirm the homestay address and bag drop before travel.','Homestays near Malpe Beach Udupi'],
  ['Sri Krishna Matha',13.34118,74.75201,1,'Morning visit and breakfast on Car Street.','Sri Krishna Matha Udupi'],
  ['Malpe Beach',13.36197,74.69753,1,'Try parasailing if the operator approves a no-dip flight.','Malpe Beach Udupi'],
  ['Kapu Lighthouse',13.22392,74.73682,1,'Aim for 4:45 pm at the tower. Leave by 6 pm for scooter return.','Kaup Lighthouse Karnataka'],
@@ -58,23 +59,24 @@ places.push(['RR Bros scooter rental',13.34484,74.73814,0,'Approximate Karavali 
 const adventureDay=()=>sat==='trek'?2:3
 const coastDay=()=>5-adventureDay()
 function itinerary(d){
- if(d===1)return ['station','hotel','rental','ferry','island','beach',sat==='trek'?'rental':'hotel']
- if(d===coastDay())return ['hotel','temple','beach','walk','harbour','delta','bridge',...(d===2?['kapu']:[]),'rental',...(d===3?['hotel','station']:[])]
+ if(d===1)return ['station','rental','hotel','ferry','island','beach',sat==='trek'?'rental':'hotel']
+ if(d===coastDay())return ['hotel','temple','beach','walk','harbour','delta','bridge',...(d===2?['kapu']:[]),'rental',...(d===3?['station']:[])]
  if(sat==='trek')return ['hotel','hidlu','summit','kollur','hotel']
- return ['hotel',...(sat?[sat==='tinton'?'resort':sat]:['kudlu','arbi','resort']),'hotel','station']
+ return ['hotel',...(sat?[sat==='tinton'?'resort':sat]:['kudlu','arbi','resort']),'station']
 }
 function route(d){
- return itinerary(d).map((id,i)=>[id,!sat&&d===3?[1,2,2,2,3,4][i]:i+1])
+ return itinerary(d).map((id,i)=>[id,!sat&&d===3?[1,2,2,2,3][i]:i+1])
 }
 const ids=['station','hotel','temple','beach','kapu','kudlu','arbi','hidlu','summit','kollur','resort','ferry','island','harbour','walk','delta','bridge','rental']
 // One-way road estimates from Udupi railway station. Off-road legs are labelled separately.
 const stationKm={
- station:'0 km',hotel:'4–5 km',rental:'4.8 km',temple:'3.7 km',beach:'10.6 km',
+ station:'0 km',hotel:'10.6 km to beach',rental:'4.8 km',temple:'3.7 km',beach:'10.6 km',
  ferry:'9.6–10.6 km',island:'9.6–10.6 km + ferry',kapu:'21.5 km',walk:'9.6 km',
  harbour:'9 km',delta:'19.5 km',bridge:'13.9 km',resort:'45.5–47.5 km',arbi:'6.4 km',
  kudlu:'51 km + walk',hidlu:'95.6 km to Nittur + trek',summit:'95.6 km to Nittur + trek',kollur:'73.4 km'
 }
 const accessNotes={
+ hotel:'The pin marks Malpe Beach. The stay address is unconfirmed.',
  island:'Road to the Malpe launch, then a boat. Confirm the jetty.',
  ferry:'Distance depends on which Malpe jetty is operating.',
  kudlu:'Road estimate to the approach only. Confirm the forest gate and trail.',
@@ -85,9 +87,10 @@ const byId=Object.fromEntries(ids.map((id,i)=>[id,places[i]]))
 const dayLabels=['','Friday','Saturday','Sunday']
 const detail={
  '1.1':'Noon planning time. Scheduled arrival is 10:40 am.',
- '1.2':'Check in and drop bags before Malpe.',
+ '1.2':'Pick up scooters on the way or after the ferry if late.',
+ '1.3':'Drop bags at the Malpe homestay.',
  '1.7':'Dinner and rest. Return scooters tonight if trekking tomorrow.',
- '3.1':'Check out early and store bags until 7 pm.'
+ '3.1':'Check out and arrange secure storage before leaving Malpe.'
 }
 let stops=[],focusStop=null
 function numberedIcon(stop,count){
@@ -171,8 +174,8 @@ function redraw(){
   for(const [id,number] of route(d)){
    const [name,lat,lng,,desc,query,key]=byId[id]
    if(key && sat && key!==sat)continue
-   const title=id==='hotel'&&number>2?(d===3?'Hotel · collect bags':'Return to hotel'):name
-   const extra=d===3&&id==='hotel'&&number>1?'Collect bags by 6:45 pm.':d===3&&id==='station'?'Arrive by 7:40 pm. Train at 9:04 pm.':d===2&&id==='hotel'?'Leave the big bags in your room.':null
+   const title=id==='hotel'&&number>3?'Return to Malpe stay':name
+   const extra=d===3&&id==='station'?'Arrive by 7:40 pm. Train at 9:04 pm.':d===2&&id==='hotel'?'Leave the big bags in your room.':null
    const label=dayLabels[d]+' '+number+' · '+title
    group.append(new Option(number+' · '+title+' · '+stationKm[id],String(stops.length)))
    stops.push({key,id,point:[lat,lng],d,number,label,desc:extra||detail[d+'.'+number]||desc,query})
@@ -218,7 +221,7 @@ function schedule(){
  notes.at(-1).hidden=!!sat
  coastRows[7].hidden=trek
  coastRows[8].innerHTML=trek?'<td>5:00 pm</td><td>Return scooters, collect bags and follow the train plan below.</td>':lastCell
- $('#friday tbody tr:last-child td:last-child').textContent=trek?'Return scooters by 7 pm and sleep early before the trek.':'Dinner in town. Park scooters securely overnight for Saturday.'
+ $('#friday tbody tr:last-child td:last-child').textContent=trek?'Return scooters by 7 pm and sleep early before the trek.':'Dinner near Malpe Beach. Park the scooters securely at the stay.'
  all('.timetablePin,.routeLine,.timeKm').forEach(b=>b.remove())
  for(const [d,rows] of [[1,all('#friday tbody tr')],[cd,coastRows.filter(r=>!r.hidden)]]){
   const order=itinerary(d)
@@ -241,7 +244,7 @@ function schedule(){
    view.onclick=()=>{sat='trek';day='2';update();$('#map').scrollIntoView()}
    row.append(view)
   }else{
-   ;['Hotel',...labels].forEach((label,i)=>row.append(stopButton(ad,i+1,key,label)))
+   ;['Malpe stay',...labels].forEach((label,i)=>row.append(stopButton(ad,i+1,key,label)))
   }
   $('.outing[data-plan="'+key+'"] h4').after(row)
  }
@@ -252,6 +255,8 @@ function link(){
  else url.searchParams.set('day',day)
  if(sat)url.searchParams.set('sat',sat)
  else url.searchParams.delete('sat')
+ if(stay===8000)url.searchParams.set('stay','8000')
+ else url.searchParams.delete('stay')
  url.hash='map'
  return url.href
 }
@@ -259,9 +264,9 @@ function link(){
 // Per-person allowances, in rupees. Shared costs have already been divided by five.
 const travelOut = {'Sleeper to Udupi':500,'Home to Bengaluru station':75}
 const travelBack = {'Sleeper to Bengaluru':500,'Bengaluru station to home':75}
-const firstDay = {'Hotel night 1':320,'Scooters':360,'Fuel, helmets and transfers':240,'Island ferry':500,'Parasailing':1500,'Meals and water':500,'Extras':100}
+const firstDay = {'Scooters':360,'Fuel, helmets and transfers':240,'Island ferry':500,'Parasailing':1500,'Meals and water':500,'Extras':100}
 const coastCosts = {'Scooters':360,'Fuel, helmets and local rides':200,'Kayaking':300}
-const secondNight = {'Hotel night 2':320,'Meals and water':550,'Entry and extras':100}
+const secondNight = {'Meals and water':550,'Entry and extras':100}
 const lastDay = {'Station transfer':140,'Bag storage and extras':130}
 const adventures = {
  kudlu:{'Cab':800,'Forest entry':100},
@@ -274,10 +279,32 @@ const stageDates=['Thu 31 Dec','Fri 1 Jan','Sat 2 Jan','Sun 3 Jan','Sun 3 Jan to
 const sumItems=items=>Object.values(items).reduce((sum,x)=>sum+x,0)
 function costStages(key){
  const hiking=key==='trek'
- return [travelOut,firstDay,
-  {...secondNight,...(hiking?adventures.trek:coastCosts)},
+ return [travelOut,{'Malpe night 1':stay/10,...firstDay},
+  {'Malpe night 2':stay/10,...secondNight,...(hiking?adventures.trek:coastCosts)},
   {...lastDay,...(hiking?coastCosts:adventures[key]),'Meals and water':key==='tinton'?250:600},
   travelBack]
+}
+function tripTotal(key){
+ return costStages(key).reduce((n,items)=>n+sumItems(items),0)
+}
+function stayBudget(){
+ all('[data-stay]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.stay)===stay)))
+ $('.staySplit').textContent=rupees(stay/2)+' per night for five · '+rupees(stay/5)+' each for both nights.'
+ const stayRow=$('#stayCost')
+ stayRow.cells[1].textContent=rupees(stay/5)
+ stayRow.cells[2].textContent=rupees(stay)
+ const shared=[travelOut,travelBack,firstDay,secondNight,coastCosts,lastDay].reduce(
+  (sum,items)=>sum+sumItems(items)-(items['Meals and water']||0),stay/5)
+ const subtotal=$('.rates tbody tr:last-child')
+ subtotal.cells[1].textContent=rupees(shared)
+ subtotal.cells[2].textContent=rupees(shared*5)
+ all('.comparison tbody tr').forEach((r,i)=>{
+  const key=Object.keys(variants)[i], cost=tripTotal(key)
+  r.cells[3].textContent=rupees(cost)
+  r.cells[4].textContent=rupees(cost*5)
+  const info=$('.outing[data-plan="'+key+'"] p strong')
+  info.textContent=rupees(cost)+' each · '+variants[key][1]
+ })
 }
 function dailyBudget(){
  const keys=sat?[sat]:Object.keys(adventures)
@@ -316,7 +343,10 @@ function dailyBudget(){
 function update(){
  schedule()
  dailyBudget()
- const [name,price,time]=variants[sat] || ['Sunday outings',0,'']
+ stayBudget()
+ const [name,time]=variants[sat] || ['Sunday outings','']
+ const price=sat?tripTotal(sat):0
+ const totals=Object.keys(variants).map(tripTotal)
  const category=sat===falls?'falls':sat
  const each=rupees(price)
  const group=rupees(price*5)
@@ -326,14 +356,14 @@ function update(){
  $('.panel .choices').hidden=day==='1'
  all('.clear').forEach(b=>b.hidden=!sat)
  all('output').forEach(v=>v.textContent=sat?dayLabels[adventureDay()]+' · '+time+' · '+each+' each for 3 days':'Waterfalls or Tinton on Sunday. The trek moves to Saturday.')
- $('.topcost').textContent=!sat?'₹7,670 – ₹10,182 each ↓':name+' · '+each+' each ↓'
+ $('.topcost').textContent=!sat?rupees(Math.min(...totals))+' – '+rupees(Math.max(...totals))+' each ↓':name+' · '+each+' each ↓'
  $('.selection').textContent=!sat?'Compare all adventures below':name+' · '+each+' each · '+group+' for five'+(price>10000?' · '+rupees(price-10000)+' over ₹10,000 each':'')
  all('.comparison tbody tr').forEach((r,i)=>r.classList.toggle('chosen',Object.keys(variants)[i]===sat))
  all('.outing').forEach(o=>o.hidden=!!sat && o.dataset.plan!==sat)
  for(let i=1;i<=3;i++) $('#'+names[i]).hidden=day!=='all'&&day!==String(i)
  $('#area').textContent=day==='all'?'All three days':day==='1'?'St Mary’s Island & Malpe':Number(day)===adventureDay()?name:sat==='trek'?'Delta Point & backwaters':'Backwaters & Kapu'
  $('#read').textContent=day==='all'?'Full itinerary':'Day '+day+' plan'
- $('#first').textContent=day==='all'?'Start at Udupi station. Numbers restart each day.':day==='1'?'First stop · Udupi station at noon':day==='2'?'Start at Hotel Bhavani · '+(sat==='trek'?'4:15 am':'7:30 am'):'Check out before leaving. Train at 9:04 pm.'
+ $('#first').textContent=day==='all'?'Start at Udupi station. Numbers restart each day.':day==='1'?'First stop · Udupi station at noon':day==='2'?'Start at Malpe · '+(sat==='trek'?'4:15 am':'7:00 am'):'Check out before leaving. Train at 9:04 pm.'
  $('#status').textContent=''
  all('.legend span').forEach((s,i)=>s.hidden=day!=='all'&&day!==String(i+1))
  const url=new URL(link())
@@ -342,6 +372,7 @@ function update(){
  history.replaceState(null,'',url.href)
  redraw()
 }
+all('[data-stay]').forEach(b=>b.onclick=()=>{stay=Number(b.dataset.stay);update()})
 all('.clear').forEach(b=>b.onclick=()=>{sat=null;falls='kudlu';update()})
 all('[data-option]').forEach(button=>button.onclick=()=>{
  const key=button.dataset.option
@@ -359,12 +390,12 @@ all('.next').forEach(a=>a.onclick=()=>{
 $('#share').onclick=async()=>{
  try{
   await navigator.clipboard.writeText(link())
-  $('#status').textContent=sat?'Link copied with your adventure.':'Link copied with all Saturday options.'
+  $('#status').textContent=sat?'Link copied with your adventure.':'Link copied with all adventures.'
  } catch {$('#status').textContent=link()}
 }
 all('input[type=checkbox]').forEach((box,i)=>{
  try{
-  const k='trips.udupi.v3.check.'+i
+  const k='trips.udupi.'+(i===1?'v4':'v3')+'.check.'+i
   box.checked=localStorage.getItem(k)==='1'
   box.onchange=()=>localStorage.setItem(k,box.checked?'1':'0')
  }catch{}
