@@ -112,6 +112,24 @@ Estimates use [OSRM](https://project-osrm.org/) and [© OpenStreetMap contributo
 
 ## Budget
 
+### Five-part trip budget
+
+Estimated costs in rupees per person. The final row covers everyone. Each journey includes ₹500 for a sleeper ticket and ₹75 for the Bengaluru transfer. These are planning allowances. Actual fares may differ.
+
+| Stage | Kudlu | Arbi | Kodachadri | Tinton |
+| --- | ---: | ---: | ---: | ---: |
+| Bengaluru → Udupi | ₹575 | ₹575 | ₹575 | ₹575 |
+| Day 1 · Friday | ₹3,520 | ₹3,520 | ₹3,520 | ₹3,520 |
+| Day 2 · Saturday | ₹1,830 | ₹1,830 | ₹3,782 | ₹1,830 |
+| Day 3 · Sunday | ₹1,770 | ₹1,170 | ₹1,730 | ₹2,820 |
+| Udupi → Bengaluru | ₹575 | ₹575 | ₹575 | ₹575 |
+| **Total each** | **₹8,270** | **₹7,670** | **₹10,182** | **₹9,320** |
+| **All five** | **₹41,350** | **₹38,350** | **₹50,910** | **₹46,600** |
+
+**Friday** includes both the ₹500 boat and ₹1,500 parasailing. If you fly on the coastal morning, move ₹1,500 to that day. If you skip it, subtract ₹1,500 from your total.
+
+**Saturday and Sunday** include the coastal day and one adventure. Kodachadri moves the coast to Sunday. The two hotel nights are split evenly between Friday and Saturday.
+
 ### How we split the cost
 
 These are estimates for five. Pick one adventure below and pay only for activities you do.

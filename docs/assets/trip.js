@@ -255,8 +255,67 @@ function link(){
  url.hash='map'
  return url.href
 }
+// Split the existing five-person estimates by when the expense occurs.
+// Per-person allowances, in rupees. Shared costs have already been divided by five.
+const travelOut = {'Sleeper to Udupi':500,'Home to Bengaluru station':75}
+const travelBack = {'Sleeper to Bengaluru':500,'Bengaluru station to home':75}
+const firstDay = {'Hotel night 1':320,'Scooters':360,'Fuel, helmets and transfers':240,'Island ferry':500,'Parasailing':1500,'Meals and water':500,'Extras':100}
+const coastCosts = {'Scooters':360,'Fuel, helmets and local rides':200,'Kayaking':300}
+const secondNight = {'Hotel night 2':320,'Meals and water':550,'Entry and extras':100}
+const lastDay = {'Station transfer':140,'Bag storage and extras':130}
+const adventures = {
+ kudlu:{'Cab':800,'Forest entry':100},
+ arbi:{'Local rides':300},
+ trek:{'Cab':1200,'Permit':400,'Guide':300,'Jeep and gate':912},
+ tinton:{'Return cab':800,'Day pass with meals':1500}
+}
+const stageNames=['Bengaluru → Udupi','Day 1 · Fri','Day 2 · Sat','Day 3 · Sun','Udupi → Bengaluru']
+const stageDates=['Thu 31 Dec','Fri 1 Jan','Sat 2 Jan','Sun 3 Jan','Sun 3 Jan to Mon 4 Jan']
+const sumItems=items=>Object.values(items).reduce((sum,x)=>sum+x,0)
+function costStages(key){
+ const hiking=key==='trek'
+ return [travelOut,firstDay,
+  {...secondNight,...(hiking?adventures.trek:coastCosts)},
+  {...lastDay,...(hiking?coastCosts:adventures[key]),'Meals and water':key==='tinton'?250:600},
+  travelBack]
+}
+function dailyBudget(){
+ const keys=sat?[sat]:Object.keys(adventures)
+ const plans=keys.map(k=>costStages(k).map(sumItems))
+ const range=(values,m=1)=>{
+  const low=Math.min(...values),high=Math.max(...values)
+  return rupees(low*m)+(low===high?'':'–'+rupees(high*m))
+ }
+ const rows=stageNames.map((name,i)=>{
+  const values=plans.map(v=>v[i])
+  const current=String(i)===day
+  return '<tr'+(current?' class="today"':'')+'><th scope="row">'+name+'</th><td>'+range(values)+'</td><td>'+range(values,5)+'</td></tr>'
+ })
+ const totals=plans.map(p=>p.reduce((s,x)=>s+x,0))
+ $('#dailyRows').innerHTML=rows.join('')
+ $('#dailyTotal').innerHTML='<tr><th scope="row">Full trip</th><td>'+range(totals)+'</td><td>'+range(totals,5)+'</td></tr>'
+ $('#dailyTitle').textContent=sat?variants[sat][0]:'All options'
+ const line=items=>Object.entries(items).map(([label,x])=>label+' '+rupees(x)).join(' · ')
+ const compactNames={kudlu:'Kudlu',arbi:'Arbi',trek:'Kodachadri',tinton:'Tinton'}
+ $('#expenseStages').innerHTML=stageNames.map((name,i)=>{
+  const groups=new Map()
+  for(const key of keys){
+   const items=costStages(key)[i]
+   const cost=sumItems(items)
+   if(!groups.has(cost))groups.set(cost,{items,labels:[]})
+   groups.get(cost).labels.push(compactNames[key])
+  }
+  const details=Array.from(groups.entries()).map(([cost,group])=>{
+   const variant=groups.size===1?'':group.labels.join(' / ')+' · '
+   return '<div class="stageItem"><strong>'+variant+rupees(cost)+' each · '+rupees(5*cost)+' for five</strong><div>'+line(group.items)+'</div></div>'
+  }).join('')
+  return '<div class="stageBlock"><h4>'+name+' <small>'+stageDates[i]+'</small></h4>'+details+'</div>'
+ }).join('')
+}
+
 function update(){
  schedule()
+ dailyBudget()
  const [name,price,time]=variants[sat] || ['Sunday outings',0,'']
  const category=sat===falls?'falls':sat
  const each=rupees(price)

@@ -193,3 +193,54 @@ select{display:block;width:100%;min-width:0;font-size:16px;margin:5px 0}
 .leaflet-tooltip.distanceTip{white-space:normal;width:max-content;max-width:min(200px,42vw);font-size:13px;line-height:1.35}
 @media screen and (min-width:1161px){.timeKm{padding-left:33px}}
 @media print{.timeKm{font-size:11px;margin-top:3px}.kmCaption,.outingKm{font-size:12px;padding:1px 0 3px;margin:0}#friday td{padding:5px 4px}}
+.quickBudget{margin-top:10px;font-size:14px;font-variant-numeric:tabular-nums}
+.quickHead{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.quickHead span{color:#416c66;font-size:13px}
+.quickHead a{margin-left:auto;font-weight:600}
+.quickBudget table{margin:4px 0 0}
+.quickBudget td,.quickBudget th{padding:4px 8px;line-height:1.35;vertical-align:middle}
+.quickBudget th:first-child{min-width:0}
+.quickBudget tbody th,.quickBudget tfoot th{color:inherit;text-transform:none;letter-spacing:0;font-size:inherit;font-weight:550}
+.quickBudget td,.quickBudget thead th:not(:first-child){text-align:right}
+.quickBudget tbody tr.today{background:#fce8c6;color:#633610}
+.quickBudget tbody tr.today>*{font-weight:700}
+.quickBudget tfoot{background:#073e46;color:white;font-weight:700}
+.quickBudget tfoot tr>*{padding-block:7px;border:0}
+.quickBudget tfoot th:first-child{border-radius:7px 0 0 7px}
+.quickBudget tfoot td:last-child{border-radius:0 7px 7px 0}
+.stageBlock{margin:12px 0;padding:14px 16px;border:1px solid #dde7e1;border-radius:12px}
+.stageBlock h4{font-size:17px;margin:0;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.stageBlock small{font-size:13px;font-weight:500;color:#576c72}
+.stageItem{margin-top:7px;font-size:14px;color:#425b60}
+.stageItem strong{color:#006157;font-size:15px}
+.stageItem+.stageItem{border-top:1px solid #dde7e1;padding-top:7px}
+.printBudget{display:none}
+@media screen and (min-width:1000px){
+ .mapColumn{grid-area:3/1/7/2;align-self:stretch;min-width:0;padding-bottom:var(--gap)}
+ #map{margin:0;max-height:none;overflow:visible;position:static}
+ #canvas,#map:has(.variants:not([hidden])) #canvas,#map:has(.choices[hidden]) #canvas{height:clamp(380px,54vh,800px)}
+ #budget{position:relative;z-index:2}
+ #map .quickBudget{margin:6px 0}
+}
+@media screen and (min-width:1000px) and (min-height:940px){
+ #map{position:sticky;top:68px;max-height:calc(100dvh - 78px);overflow:auto}
+ #canvas,#map:has(.variants:not([hidden])) #canvas,#map:has(.choices[hidden]) #canvas{height:clamp(300px,calc(100dvh - 710px),820px)}
+}
+@media screen and (max-width:560px){
+ .quickBudget table{font-size:13px}
+ .quickBudget th,.quickBudget td{padding:6px 3px}
+ .quickBudget td{overflow-wrap:normal}
+ .quickBudget .quickHead{gap:4px}
+ .quickHead span{font-size:12px}
+ .quickHead a{font-size:13px}
+ .quickBudget thead th{font-size:10px}
+ .quickBudget th:first-child{width:38%}
+ .quickBudget td:last-child{width:34%}
+}
+@media print{
+ .printBudget{display:block}
+ #budget .rates,#budget .comparison{display:none}
+ #budget .printBudget h3{font-size:28px;margin:10px 0}
+ #budget .printBudget td,#budget .printBudget th{padding:7px 5px}
+ #budget .printBudget p,#budget .expenses>p{margin:11px 0;font-size:13.5px;line-height:1.4}
+}
