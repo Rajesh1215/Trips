@@ -58,7 +58,7 @@ places.push(['RR Bros scooter rental',13.34484,74.73814,0,'Approximate Karavali 
 const adventureDay=()=>sat==='trek'?2:3
 const coastDay=()=>5-adventureDay()
 function itinerary(d){
- if(d===1)return ['station','hotel','rental','ferry','island','beach','hotel']
+ if(d===1)return ['station','hotel','rental','ferry','island','beach',sat==='trek'?'rental':'hotel']
  if(d===coastDay())return ['hotel','temple','beach','walk','harbour','delta','bridge',...(d===2?['kapu']:[]),'rental',...(d===3?['hotel','station']:[])]
  if(sat==='trek')return ['hotel','hidlu','summit','kollur','hotel']
  return ['hotel',...(sat?[sat==='tinton'?'resort':sat]:['kudlu','arbi','resort']),'hotel','station']
@@ -67,6 +67,20 @@ function route(d){
  return itinerary(d).map((id,i)=>[id,!sat&&d===3?[1,2,2,2,3,4][i]:i+1])
 }
 const ids=['station','hotel','temple','beach','kapu','kudlu','arbi','hidlu','summit','kollur','resort','ferry','island','harbour','walk','delta','bridge','rental']
+// One-way road estimates from Udupi railway station. Off-road legs are labelled separately.
+const stationKm={
+ station:'0 km',hotel:'4–5 km',rental:'4.8 km',temple:'3.7 km',beach:'10.6 km',
+ ferry:'9.6–10.6 km',island:'9.6–10.6 km + ferry',kapu:'21.5 km',walk:'9.6 km',
+ harbour:'9 km',delta:'19.5 km',bridge:'13.9 km',resort:'45.5–47.5 km',arbi:'6.4 km',
+ kudlu:'51 km + walk',hidlu:'95.6 km to Nittur + trek',summit:'95.6 km to Nittur + trek',kollur:'73.4 km'
+}
+const accessNotes={
+ island:'Road to the Malpe launch, then a boat. Confirm the jetty.',
+ ferry:'Distance depends on which Malpe jetty is operating.',
+ kudlu:'Road estimate to the approach only. Confirm the forest gate and trail.',
+ hidlu:'Nittur is the reference village. Confirm the actual meeting point with your guide.',
+ summit:'Allow about 11 km on foot from the trailhead via Hidlumane.'
+}
 const byId=Object.fromEntries(ids.map((id,i)=>[id,places[i]]))
 const dayLabels=['','Friday','Saturday','Sunday']
 const detail={
@@ -94,9 +108,9 @@ function drawPins(){
  }
  for(const {list} of clusters){
   const s=list[0]
-  const label=s.label+(list.length>1?' · '+(list.length-1)+' more':'')
+  const label=s.label+' · '+stationKm[s.id]+' from Udupi station'+(list.length>1?' · '+(list.length-1)+' more':'')
   const marker=L.marker(s.point,{icon:numberedIcon(s,list.length),title:label,alt:label,riseOnHover:true})
-  marker.bindTooltip(label,{direction:'top',offset:[0,-12]})
+  marker.bindTooltip(label,{direction:'auto',className:'distanceTip',offset:[7,0]})
   const block=document.createElement('div')
   const title=document.createElement('strong')
   title.textContent=s.label
@@ -105,13 +119,18 @@ function drawPins(){
   a.target='_blank'
   a.rel='noopener'
   a.textContent='Open in Google Maps ↗'
-  block.append(title,document.createElement('br'),s.desc,a)
+  const km=document.createElement('div')
+  km.className='popupKm'
+  km.textContent=stationKm[s.id]+' from Udupi railway station'
+  block.append(title,km,s.desc)
+  if(accessNotes[s.id])block.append(' '+accessNotes[s.id])
+  block.append(a)
   if(list.length>1){
    const nearby=document.createElement('div')
    nearby.className='nearby'
    for(const other of list.slice(1)){
     const button=document.createElement('button')
-    button.textContent=other.label
+    button.textContent=other.label+' · '+stationKm[other.id]
     button.onclick=()=>zoomTo(other)
     nearby.append(button)
    }
@@ -155,8 +174,8 @@ function redraw(){
    const title=id==='hotel'&&number>2?(d===3?'Hotel · collect bags':'Return to hotel'):name
    const extra=d===3&&id==='hotel'&&number>1?'Collect bags by 6:45 pm.':d===3&&id==='station'?'Arrive by 7:40 pm. Train at 9:04 pm.':d===2&&id==='hotel'?'Leave the big bags in your room.':null
    const label=dayLabels[d]+' '+number+' · '+title
-   group.append(new Option(number+' · '+title,String(stops.length)))
-   stops.push({key,point:[lat,lng],d,number,label,desc:extra||detail[d+'.'+number]||desc,query})
+   group.append(new Option(number+' · '+title+' · '+stationKm[id],String(stops.length)))
+   stops.push({key,id,point:[lat,lng],d,number,label,desc:extra||detail[d+'.'+number]||desc,query})
   }
   $('#loc').append(group)
  }
@@ -200,9 +219,18 @@ function schedule(){
  coastRows[7].hidden=trek
  coastRows[8].innerHTML=trek?'<td>5:00 pm</td><td>Return scooters, collect bags and follow the train plan below.</td>':lastCell
  $('#friday tbody tr:last-child td:last-child').textContent=trek?'Return scooters by 7 pm and sleep early before the trek.':'Dinner in town. Park scooters securely overnight for Saturday.'
- all('.timetablePin,.routeLine').forEach(b=>b.remove())
+ all('.timetablePin,.routeLine,.timeKm').forEach(b=>b.remove())
  for(const [d,rows] of [[1,all('#friday tbody tr')],[cd,coastRows.filter(r=>!r.hidden)]]){
-  rows.forEach((r,i)=>r.cells[0].prepend(stopButton(d,i+1)))
+  const order=itinerary(d)
+  rows.forEach((r,i)=>{
+   const cell=r.cells[0]
+   const distance=document.createElement('small')
+   distance.className='timeKm'
+   distance.textContent=stationKm[order[i]]
+   distance.title=distance.textContent+' from Udupi railway station'
+   cell.prepend(stopButton(d,i+1))
+   cell.append(distance)
+  })
  }
  for(const [key,labels] of Object.entries(routeLabels)){
   const row=document.createElement('div')

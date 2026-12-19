@@ -10,6 +10,30 @@
 
 Confirm all five train tickets and both hotel nights before booking activities.
 
+## Distances from Udupi railway station (UD)
+
+These are one-way road estimates from the station. Each row starts at the same point. The boat and trekking sections are separate.
+
+| Stop | From the station |
+| --- | --- |
+| Sri Krishna Matha and Car Street | 3.7 km |
+| Hotel Bhavani | 4–5 km |
+| RR Bros scooter rental area | 4.8 km |
+| Arbi Falls area | 6.4 km |
+| Malpe harbour | 9 km |
+| Malpe Sea Walk | 9.6 km |
+| Malpe Beach | 10.6 km |
+| St Mary’s Island | 9.6–10.6 km to the Malpe launch, then a ferry |
+| Kemmannu Hanging Bridge | 13.9 km |
+| Delta Point, Kodi Bengre | 19.5 km |
+| Kapu Lighthouse | 21.5 km |
+| Tinton Adventure Resort | 45.5–47.5 km depending on the route |
+| Kudlu Theertha | About 51 km to the approach, then a forest walk. Check the actual entry gate. |
+| Kollur jeep pickup | 73.4 km |
+| Kodachadri via Hidlumane | 95.6 km to Nittur village. Confirm the trailhead with your guide. Allow about 11 km on foot from the trailhead to the summit. |
+
+Estimates use [OSRM](https://project-osrm.org/) and [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright), plus the [hotel](https://www.hotelbhavaniudupi.in/) and [resort](https://tintonresorts.com/how-to-reach/) directions. Actual routes, launch points and trail access may vary.
+
 ## Friday
 
 ### St Mary’s Island and Malpe Beach

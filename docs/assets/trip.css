@@ -185,3 +185,11 @@ select{display:block;width:100%;min-width:0;font-size:16px;margin:5px 0}
  #coast td{padding:7px 6px;font-size:13.5px}
  #coast h3{font-size:29px}
 }
+.kmCaption{font-size:14px;font-weight:600;color:#225f57;text-align:left;padding:5px 0 8px;text-transform:none}
+.timeKm,.outingKm,.popupKm{color:#116457;font-weight:650;font-variant-numeric:tabular-nums}
+.timeKm{display:block;white-space:normal;margin-top:5px;font-size:13px;line-height:1.25}
+.outingKm{margin:4px 0 8px;font-size:14px}
+.popupKm{margin:5px 0;background:#ecf6f1;padding:4px 6px;border-radius:6px;font-size:13px}
+.leaflet-tooltip.distanceTip{white-space:normal;width:max-content;max-width:min(200px,42vw);font-size:13px;line-height:1.35}
+@media screen and (min-width:1161px){.timeKm{padding-left:33px}}
+@media print{.timeKm{font-size:11px;margin-top:3px}.kmCaption,.outingKm{font-size:12px;padding:1px 0 3px;margin:0}#friday td{padding:5px 4px}}
