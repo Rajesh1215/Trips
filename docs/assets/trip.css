@@ -123,7 +123,7 @@ select{display:block;width:100%;min-width:0;font-size:16px;margin:5px 0}
  header p:last-of-type{grid-area:4/2/5/3;font-size:14px;color:#d5eeed;padding-top:6px}
  #map{grid-area:3/1/7/2;position:sticky;top:70px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px;margin:0 0 var(--gap);padding:16px var(--pad);max-height:calc(100dvh - 82px);overflow:auto;scrollbar-width:thin}
  #map>*{grid-column:1/-1}
- #map>.tag,#map #read,#saturday>.choices{display:none}
+ #map>.tag,#map #read,#adventure>.choices{display:none}
  #map .days{margin:0 0 10px}
  .days button,.categories button{padding:7px 6px;min-height:44px}
  .days small{display:inline;margin-left:6px}
@@ -174,4 +174,14 @@ select{display:block;width:100%;min-width:0;font-size:16px;margin:5px 0}
 @media screen and (max-width:1160px){
  section:not(#budget) td:first-child{width:85px}
  td .timetablePin{display:flex;margin:-3px 0 2px -3px}
+}
+
+.trainhome{margin-top:12px;padding:10px 14px;background:#edf4ef;border-radius:10px}
+.trainhome p{margin:0}
+@media print{
+ #adventure,#coast,.trainhome{font-size:13.3px}
+ #adventure h4{font-size:17px;margin:10px 0 3px}
+ #adventure p{margin:5px 0}
+ #coast td{padding:7px 6px;font-size:13.5px}
+ #coast h3{font-size:29px}
 }

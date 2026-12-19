@@ -12,114 +12,114 @@ Confirm all five train tickets and both hotel nights before booking activities.
 
 ## Friday
 
-### St Mary’s Island, Malpe and Kapu
+### St Mary’s Island and Malpe Beach
 
-**Thursday night** · Meet at [KSR Bengaluru](https://www.google.com/maps/search/?api=1&query=KSR+Bengaluru+railway+station) by 5:50 pm. Take [Panchaganga Express 16595](https://www.confirmtkt.com/train-schedule/16595) at 6:50 pm. Set a 3:50 am alarm. The train stops at Udupi for only two minutes.
+**Thursday 31 December** · Meet at [KSR Bengaluru](https://www.google.com/maps/search/?api=1&query=KSR+Bengaluru+railway+station) by 7:30 pm for [SMVB–Murdeshwar Express 16585](https://tickets.paytm.com/trains/16585-smvb-mrdw-exp). Departure is listed at **8:25 pm from KSR** or 8:45 pm from Kengeri. Use the station on your ticket. Check [NTES](https://enquiry.indianrail.gov.in/mntes/) before leaving.
 
 | Time | Friday plan |
 | --- | --- |
-| 4:16 am | Get off at [Udupi station](https://www.google.com/maps/search/?api=1&query=Udupi+railway+station+Indrali). Wait together. Around 5:35 am take two autos to the lodge if the rooms are confirmed. |
-| 6:00 am | [Hotel Bhavani](https://maps.app.goo.gl/rUqgw5P26rpN5SKT9). Shower, leave the big bags in the rooms and carry a daypack. |
-| 7:00 am | Breakfast on Car Street. Visit [Krishna Matha](https://www.google.com/maps/search/?api=1&query=Sri+Krishna+Matha+Udupi) only if the queue is short. Leave by 8:10 am. |
-| 8:45 am | Check in at the operator’s confirmed [Malpe ferry point](https://www.google.com/maps/search/?api=1&query=Malpe+Beach+St+Marys+Island+Boating). Ask when all five can sail and return. |
-| 9:00 am | Take the boat to [St Mary’s Island](https://karnatakatourism.org/en/attractions/st-marys-island/). Explore the basalt columns and shell beach. Aim to be back at Malpe by 11:45 am. |
-| Noon | Lunch by [Malpe Beach](https://www.google.com/maps/search/?api=1&query=Malpe+Beach+Udupi). Check the queue and price for five. |
-| 1:00 pm | Try [parasailing](https://karnatakatourism.org/en/attractions/malpe-beach/) if conditions allow. Request a no-dip flight and confirm everyone can finish by 3:30 pm. |
-| 3:30 pm | Leave Malpe for [Kapu Lighthouse](https://www.google.com/maps/search/?api=1&query=Kaup+Lighthouse+Karnataka). Aim to arrive by 4:45 pm. Check [tower hours](https://www.udupitourism.com/explore/beaches-and-adventure/kaup-beach/) and watch sunset from the beach. |
-| 8:00 pm | Dinner in town. Confirm tomorrow’s driver and pickup time. Keep both rooms for Saturday night. |
+| Noon | Meet at [Udupi station](https://www.google.com/maps/search/?api=1&query=Udupi+railway+station+Indrali). Scheduled arrival is 10:40 am. If on time, start earlier. Eat on the train or pick up lunch to go. |
+| 12:25 pm | Two autos to [Hotel Bhavani](https://maps.app.goo.gl/rUqgw5P26rpN5SKT9). Check in, leave bags, freshen up and confirm the afternoon boat. |
+| 12:50 pm | Collect three prebooked scooters at [RR Bros, Udupi](https://ezrental.in/). If paperwork or traffic threatens the ferry, take autos directly to Malpe and collect scooters later. |
+| 1:45 pm | Check in at the confirmed [Malpe launch](https://www.google.com/maps/search/?api=1&query=Malpe+Beach+St+Marys+Island+Boating). Ask when all five can sail and return. |
+| 2:00 pm | Aim for [St Mary’s Island](https://www.stmarysmalpe.com/about). Allow about two hours on the round trip plus queues. See the basalt columns and shell beach. |
+| 4:30 pm | Back at [Malpe Beach](https://www.google.com/maps/search/?api=1&query=Malpe+Beach+Udupi). If the queue allows, try [parasailing](https://karnatakatourism.org/en/attractions/malpe-beach/). Otherwise save it for the coastal morning. Enjoy sunset here. |
+| 7:00 pm | Return to town, have dinner and rest. Park scooters securely overnight for Saturday’s coast ride. |
 
-**If the boat runs late** skip parasailing to protect sunset at Kapu. If the sea is rough, skip both activities. Ferry times depend on conditions and queues.
+**Protect the island visit.** A 2 pm departure is a target. Check the last sailing and weather before leaving town. If boats stop, stay at Malpe. Keep Kapu for the coastal day.
 
-**Water safety** · Tell the operator if you cannot swim. Wear a fitted life jacket on boats and for water activities. Skip any ride if eligibility, equipment or conditions are unclear.
+**Scooters** · Three licensed drivers, five helmets. Anyone without a licence rides pillion. [RR Bros](https://ezrental.in/terms) counts 24 hours per rental day. Confirm the pickup pin, fuel policy, kilometre limit and holiday hours.
 
-[Station to hotel](https://www.google.com/maps/dir/?api=1&origin=Udupi+Railway+Station&destination=Hotel+Bhavani+Boarding+and+Lodging+Maruthi+Veethika+Udupi) · [Malpe to Kapu](https://www.google.com/maps/dir/?api=1&origin=Malpe+Beach&destination=Kaup+Lighthouse+Karnataka)
+**If choosing Kodachadri** return scooters by 7 pm Friday and rehire on Sunday. Make time for an early night before the 4:15 am start.
 
 ## Saturday
 
-### Choose one outing
+### Krishna Matha, backwaters and Kapu
 
-Leave the big bags in the rooms. The amounts below cover the whole weekend per person, including both nights and Sunday kayaking.
+**Coastal day** · Use the same scooters from Friday. Keep luggage in the hotel. Confirm the kayaking tide and [Kapu tower hours](https://www.udupitourism.com/explore/beaches-and-adventure/kaup-beach/) before leaving.
+
+| Time | Coast plan |
+| --- | --- |
+| 7:30 am | Start from the hotel. Bring a towel, spare clothes, sunscreen and water. |
+| 7:45 am | [Sri Krishna Matha](https://www.google.com/maps/search/?api=1&query=Sri+Krishna+Matha+Udupi), then dosa and filter coffee at [Mitra Samaj](https://www.google.com/maps/search/?api=1&query=Mitra+Samaj+Car+Street+Udupi). Leave by 9 am. |
+| 9:30 am | [Malpe Beach](https://www.google.com/maps/search/?api=1&query=Malpe+Beach+Udupi). This is the second chance for parasailing if Friday was busy. Ask for a no-dip flight. |
+| 10:45 am | Short [Malpe Sea Walk](https://www.google.com/maps/search/?api=1&query=Malpe+Sea+Walk). Skip this walk if the queue runs late. |
+| 11:30 am | Early lunch at [Malpe harbour](https://www.google.com/maps/search/?api=1&query=restaurants+Malpe+Harbour). Leave by 12:15 pm. |
+| 1:00 pm | [Delta Point, Kodi Bengre](https://www.google.com/maps/search/?api=1&query=Delta+Point+Kodi+Bengre). See the estuary from shore and leave by 1:25 pm. |
+| 2:00 pm | [Kemmannu Hanging Bridge](https://www.google.com/maps/search/?api=1&query=Kemmannu+Hanging+Bridge+Thonse) from the bank. [Crossing is reported closed](https://exploreudupi.com/attractions/hanging-bridge-kemmannu/). Try a prearranged guided tandem kayak session. Leave by 3:15 pm. |
+| 4:45 pm | [Kapu Lighthouse](https://www.google.com/maps/search/?api=1&query=Kaup+Lighthouse+Karnataka). Try the tower if open. Watch the evening light from shore. Leave by 6 pm, earlier in traffic. |
+| 7:00 pm | Refuel and return all scooters before the listed 7:30 pm closing. Collect deposits and confirm the morning cab. |
+
+**Water safety** · Tell the operator if you cannot swim. Require explicit clearance, supervision and a fitted life jacket. Stay ashore if unsure. Skip Delta Point if needed to protect the kayak slot.
+
+**Kodachadri alternative** · Do this coastal day on Sunday instead. Check out first, store bags, rehire scooters and skip Kapu. Return scooters by 5 pm and follow the Sunday train plan.
+
+## Sunday
+
+### Choose one adventure
+
+**Sunday bags** · Check out before leaving. Confirm secure storage for all five bags until 7 pm, with a receipt. Check [station lockers](https://konkanrailway.com/en/node/6551) if needed. Carry valuables. Book a return cab with a fixed pickup.
 
 #### Waterfalls · Kudlu Theertha
 
-**₹8,670 each · 7 am to 4:30 pm** · Start with packed breakfast. Drive via Hebri to [Kudlu Theertha Falls](https://www.google.com/maps/search/?api=1&query=Kudlu+Theertha+Falls+Hebri). [Udupi Tourism](https://www.udupitourism.com/explore/nature-and-wildlife/kudlu-theertha-waterfall/) lists a 3–4 km forest trail. Check access, flow and the gate deadline first.
+**₹8,270 each · 7 am to 4:30 pm** · Start with packed breakfast. Drive via Hebri to [Kudlu Theertha Falls](https://www.google.com/maps/search/?api=1&query=Kudlu+Theertha+Falls+Hebri). [Udupi Tourism](https://www.udupitourism.com/explore/nature-and-wildlife/kudlu-theertha-waterfall/) lists a 3–4 km forest trail. Check access, flow and the gate deadline first.
 
 **9 am to 1:30 pm** · Allow time for entry, the walk both ways and photos. Stay on dry ground, avoid the pool and turn back if a crossing is unsafe. Lunch near Hebri on the return drive.
 
 #### Waterfalls · Arbi in Manipal
 
-**₹8,070 each · 8:30 am to noon** · Prefer a shorter morning? Swap Kudlu for [Arbi Falls](https://www.google.com/maps/search/?api=1&query=Arbi+Falls+Manipal). This [seasonal cascade](https://www.udupitourism.com/explore/nature-and-wildlife/arbi-falls-manipal/) can have little water in winter. Check flow and public access locally. Skip it if dry. Have lunch in Manipal and keep the afternoon free.
+**₹7,670 each · 8:30 am to noon** · Prefer a shorter morning? Swap Kudlu for [Arbi Falls](https://www.google.com/maps/search/?api=1&query=Arbi+Falls+Manipal). This [seasonal cascade](https://www.udupitourism.com/explore/nature-and-wildlife/arbi-falls-manipal/) can have little water in winter. Check flow and public access locally. Skip it if dry. Have lunch in Manipal and keep the afternoon free.
 
-#### Kodachadri via Hidlumane
+#### Tinton Adventure Resort
 
-**₹10,582 each · 4:15 am to about 9 pm** · The toughest option. Book [forest permits](https://aranyavihaara.karnataka.gov.in/), a guide, a jeep descent and a cab pickup in Kollur before leaving. Take ID, packed food, water and shoes with grip.
+**₹9,320 each · 7:15 am to 6:45 pm** · Prebook a return cab to [Tinton near Belve](https://www.google.com/maps/search/?api=1&query=Tinton+Adventure+Resort+Thombathu+Belve+Karnataka). The [day pass](https://tintonresorts.com/packages/dayout-package/) runs from 9 am to 5 pm. Confirm the holiday price and operating activities.
+
+**9 am** · Breakfast, ropes, zipline and climbing wall. **1 pm** · Buffet lunch, team games and evening snacks. Ask about supervised water activities and [clothing rules](https://tintonresorts.com/faqs/). Motorboats cost extra. Meet the driver by 4:45 pm and leave by 5 pm sharp.
+
+#### Kodachadri via Hidlumane · Saturday only
+
+**₹10,182 each · 4:15 am to about 9 pm** · Swap days. Trek Saturday, keep bags in the room and do the shorter coast plan Sunday. Book [forest permits](https://aranyavihaara.karnataka.gov.in/), a guide, a jeep descent and a cab pickup in Kollur before leaving. Take ID, packed food, water and shoes with grip.
 
 **4:15 am** · Cab to the guide’s confirmed meeting point near Marakutuka. Start around 8 am only with clearance. Trek through streams and wet rock sections to Hidlumane Falls, then climb towards Kodachadri. [The ascent is about 11 km](https://indiahikes.com/documented-trek/kodachadri-trek). Avoid pools and turn back if conditions are unsafe.
 
 **By 3:15 pm** · Follow the guide’s turnaround time and forest deadline. Walk back to the upper jeep stand, descend to [Kollur](https://www.google.com/maps/search/?api=1&query=Kollur+Karnataka) and meet the cab for Udupi. The short jeep route up bypasses Hidlumane.
 
-#### Tinton Adventure Resort
-
-**₹9,720 each · 7:15 am to 7 pm** · Prebook a return cab to [Tinton near Belve](https://www.google.com/maps/search/?api=1&query=Tinton+Adventure+Resort+Thombathu+Belve+Karnataka). The [day pass](https://tintonresorts.com/packages/dayout-package/) runs from 9 am to 5 pm. Confirm the holiday price and operating activities.
-
-**9 am** · Breakfast, ropes, zipline and climbing wall. **1 pm** · Buffet lunch, team games and evening snacks. Ask about supervised water activities and [clothing rules](https://tintonresorts.com/faqs/). Motorboats cost extra. Meet the driver by 4:50 pm.
-
-## Sunday
-
-### Sea Walk, Delta Point and the backwaters
-
-**Bags first** · A Friday 6 am check-in for two 24-hour stays means checkout by Sunday 6 am. Arrange secure storage for five bags until 7 pm before booking. Keep IDs, money and phones with you.
-
-| Time | Sunday plan |
-| --- | --- |
-| 6:00 am | Check out and get a bag receipt. If the lodge cannot store bags, try [Udupi station lockers](https://konkanrailway.com/en/node/6551). Space is limited. Confirm a fallback before leaving the hotel. |
-| 7:30 am | Enjoy dosa and coffee at [Mitra Samaj](https://www.google.com/maps/search/?api=1&query=Mitra+Samaj+Car+Street+Udupi). Visit Krishna Matha if you missed it on Friday. Browse Car Street and leave by 10 am. |
-| 10:45 am | Stroll along [Malpe Sea Walk](https://www.google.com/maps/search/?api=1&query=Malpe+Sea+Walk) and watch the fishing boats. Take a break in the shade before lunch. |
-| Noon | Try a fish thali or vegetarian meals near [Malpe harbour](https://www.google.com/maps/search/?api=1&query=restaurants+Malpe+Harbour). Leave by 1:15 pm. |
-| 2:05 pm | [Delta Point, Kodi Bengre](https://www.google.com/maps/search/?api=1&query=Delta+Point+Kodi+Bengre). See where the river meets the sea. Stay on shore and leave by 2:35 pm. |
-| 3:15 pm | View [Kemmannu Hanging Bridge](https://www.google.com/maps/search/?api=1&query=Kemmannu+Hanging+Bridge+Thonse) from the bank. The [bridge is reported closed to walkers](https://exploreudupi.com/attractions/hanging-bridge-kemmannu/). Try guided tandem kayaking nearby if the tide and operator allow. |
-| 4:30 pm | Leave Kemmannu. Collect all five bags by 6:20 pm. Get dinner to go and leave for the station by 7:10 pm. |
-| 7:40 pm | Reach Udupi station. Check [live status](https://enquiry.indianrail.gov.in/mntes/), platform and coach position. |
-| 9:04 pm | [Panchaganga Express 16596](https://www.confirmtkt.com/train-schedule/16596) departs for KSR Bengaluru. Scheduled arrival is 7:15 am Monday. |
-
-**Running late?** Skip the Sea Walk first. If still at Malpe after 1:35 pm, skip Delta Point too. Keep the 4:30 pm departure even if you miss kayaking.
-
-**Kayaking** · Reserve a time suitable for the tide. Ask for explicit non-swimmer clearance and a fitted life jacket. Stay on the bank if unsure. Saligrama is a backup only if Kemmannu is unavailable and the driver can keep the return time.
+**Sunday train** · Collect bags by 6:45 pm, pick up a packed dinner and leave by 7:10 pm. Aim for Udupi station by 7:40 pm. [Panchaganga 16596](https://www.confirmtkt.com/train-schedule/16596) leaves at **9:04 pm** and reaches KSR Bengaluru Monday at 7:15 am. Skip the dinner stop if delayed.
 
 ## Budget
 
 ### How we split the cost
 
-These are estimates for five. Pick one Saturday row below and pay only for activities you do.
+These are estimates for five. Pick one adventure below and pay only for activities you do.
 
 | Shared itinerary | Each | All five |
 | --- | ---: | ---: |
 | Two sleeper trains | ₹1,000 | ₹5,000 |
 | Two rooms for two nights | ₹640 | ₹3,200 |
-| Friday autos and cab | ₹900 | ₹4,500 |
-| Sunday cab and bag pickup | ₹800 | ₹4,000 |
+| 3 scooters × 2 days | ₹720 | ₹3,600 |
+| Fuel, helmets and transfers | ₹580 | ₹2,900 |
 | St Mary’s return boat | ₹500 | ₹2,500 |
 | Parasailing | ₹1,500 | ₹7,500 |
 | Kemmannu kayaking | ₹300 | ₹1,500 |
 | Bengaluru transfers | ₹150 | ₹750 |
 | Lockers, entry fees and extras | ₹330 | ₹1,650 |
-| **Before food and Saturday** | **₹6,120** | **₹30,600** |
+| **Before food and adventure** | **₹5,720** | **₹28,600** |
 
-| Saturday | Outing each | Trip food each | Total each | All five |
+| Adventure | Outing each | Trip food each | Total each | All five |
 | --- | ---: | ---: | ---: | ---: |
-| Kudlu | ₹900 | ₹1,650 | ₹8,670 | ₹43,350 |
-| Arbi | ₹300 | ₹1,650 | ₹8,070 | ₹40,350 |
-| Kodachadri | ₹2,812 | ₹1,650 | ₹10,582 | ₹52,910 |
-| Tinton | ₹2,300 | ₹1,300 | ₹9,720 | ₹48,600 |
+| Kudlu | ₹900 | ₹1,650 | ₹8,270 | ₹41,350 |
+| Arbi | ₹300 | ₹1,650 | ₹7,670 | ₹38,350 |
+| Kodachadri | ₹2,812 | ₹1,650 | ₹10,182 | ₹50,910 |
+| Tinton | ₹2,300 | ₹1,300 | ₹9,320 | ₹46,600 |
 
 **Outing estimates per person** · Kudlu includes ₹800 for the cab and ₹100 for entry. Arbi allows ₹300 for local travel. Kodachadri allows ₹1,200 for the cab, ₹400 for permits, ₹300 for a guide and ₹912 for the jeep and gate. Tinton includes ₹800 for the cab and ₹1,500 for the pass with two meals and snacks.
 
 ## Before we go
 
 - [ ] **Trains** — Check five berths both ways on [IRCTC](https://www.irctc.co.in/nget/train-search).
-- [ ] **Rooms** — Call [Hotel Bhavani](https://www.hotelbhavaniudupi.in/) on 0820-2526980. Confirm a double and triple for two nights, 6 am arrival, Sunday bag storage and the holiday price. Keep a refundable backup.
-- [ ] **Driver** — Confirm three days of pickups, waiting, luggage space, parking and Sunday station drop.
-- [ ] **Activities** — Agree on one Saturday plan. Confirm access, permits, guides, tides, ferry and prices.
+- [ ] **Rooms** — Call [Hotel Bhavani](https://www.hotelbhavaniudupi.in/) on 0820-2526980. Confirm a double and triple for two nights, noon arrival, Sunday bag storage and the holiday price. Keep a refundable backup.
+- [ ] **Driver** — Confirm scooter costs, cab waiting and station transfers. Allow ₹600 per scooter per day.
+- [ ] **Activities** — Agree on one adventure. Confirm access, permits, guides, tides, ferry and prices.
 - [ ] **Pack** — ID, tickets, power bank, water, sunscreen, towel, trainers, synthetic swimwear, dry clothes and a wet bag.
 
 [Hotel policy](https://www.hotelbhavaniudupi.in/faq.html) · [Malpe activities](https://karnatakatourism.org/en/attractions/malpe-beach/) · [Locker rates](https://www.daijiworld.com/news/newsDisplay?newsID=1295327)
