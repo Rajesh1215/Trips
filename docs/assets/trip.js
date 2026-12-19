@@ -68,17 +68,19 @@ function route(d){
  return itinerary(d).map((id,i)=>[id,!sat&&d===3?[1,2,2,2,3][i]:i+1])
 }
 const ids=['station','hotel','temple','beach','kapu','kudlu','arbi','hidlu','summit','kollur','resort','ferry','island','harbour','walk','delta','bridge','rental']
-// One-way road estimates from Udupi railway station. Off-road legs are labelled separately.
-const stationKm={
- station:'0 km',hotel:'~10–11 km',rental:'~10.6 km',temple:'3.7 km',beach:'10.6 km',
- ferry:'9.6–10.6 km',island:'9.6–10.6 km + ferry',kapu:'21.5 km',walk:'9.6 km',
- harbour:'9 km',delta:'19.5 km',bridge:'13.9 km',resort:'45.5–47.5 km',arbi:'6.4 km',
- kudlu:'51 km + walk',hidlu:'95.6 km to Nittur + trek',summit:'95.6 km to Nittur + trek',kollur:'73.4 km'
+// OSRM one-way road estimates from Golden Beach Homestay (Malpe).
+// Use the beach launch for the island and Nittur for the off-road trek.
+const stayDistance={
+ station:'10 km',hotel:'0 km',temple:'7.4 km',beach:'400 m',
+ kapu:'21.5 km',kudlu:'58 km + walk',arbi:'13.3 km',hidlu:'97.3 km to Nittur + trek',
+ summit:'97.3 km to Nittur + trek',kollur:'75.2 km',resort:'49.3 km',ferry:'400 m',
+ island:'400 m + ferry',harbour:'1.3 km',walk:'1.5 km',delta:'11.4 km',
+ bridge:'7.9 km',rental:'400 m'
 }
 const accessNotes={
  hotel:'Approximate map location. Confirm the host’s pin before travel.',
- island:'Road to the Malpe launch, then a boat. Confirm the jetty.',
- ferry:'Distance depends on which Malpe jetty is operating.',
+ island:'Distance to the beach launch only. Confirm the jetty before walking there.',
+ ferry:'Estimate to the beach launch. Confirm the jetty as the harbour is farther.',
  kudlu:'Road estimate to the approach only. Confirm the forest gate and trail.',
  hidlu:'Nittur is the reference village. Confirm the actual meeting point with your guide.',
  summit:'Allow about 11 km on foot from the trailhead via Hidlumane.'
@@ -110,7 +112,7 @@ function drawPins(){
  }
  for(const {list} of clusters){
   const s=list[0]
-  const label=s.label+' · '+stationKm[s.id]+' from Udupi station'+(list.length>1?' · '+(list.length-1)+' more':'')
+  const label=s.label+' · '+stayDistance[s.id]+' from Golden Beach Homestay'+(list.length>1?' · '+(list.length-1)+' more':'')
   const marker=L.marker(s.point,{icon:numberedIcon(s,list.length),title:label,alt:label,riseOnHover:true})
   marker.bindTooltip(label,{direction:'auto',className:'distanceTip',offset:[7,0]})
   const block=document.createElement('div')
@@ -123,7 +125,7 @@ function drawPins(){
   a.textContent='Open in Google Maps ↗'
   const km=document.createElement('div')
   km.className='popupKm'
-  km.textContent=stationKm[s.id]+' from Udupi railway station'
+  km.textContent=stayDistance[s.id]+' from Golden Beach Homestay'
   block.append(title,km,s.desc)
   if(accessNotes[s.id])block.append(' '+accessNotes[s.id])
   block.append(a)
@@ -132,7 +134,7 @@ function drawPins(){
    nearby.className='nearby'
    for(const other of list.slice(1)){
     const button=document.createElement('button')
-    button.textContent=other.label+' · '+stationKm[other.id]
+    button.textContent=other.label+' · '+stayDistance[other.id]
     button.onclick=()=>zoomTo(other)
     nearby.append(button)
    }
@@ -176,7 +178,7 @@ function redraw(){
    const title=id==='rental'?(number===2?'Pick up scooters · Malpe Beach Riders':'Return scooters · Malpe Beach Riders'):id==='hotel'&&number>3?'Return to Malpe stay':name
    const extra=d===3&&id==='hotel'&&sat==='trek'?'Check out and confirm secure bag storage until 5 pm.':d===3&&id==='station'?'Arrive by 7:40 pm. Train at 9:04 pm.':d===2&&id==='hotel'?'Leave the big bags in your room.':null
    const label=dayLabels[d]+' '+number+' · '+title
-   group.append(new Option(number+' · '+title+' · '+stationKm[id],String(stops.length)))
+   group.append(new Option(number+' · '+title+' · '+stayDistance[id],String(stops.length)))
    stops.push({key,id,point:[lat,lng],d,number,label,desc:extra||detail[d+'.'+number]||desc,query})
   }
   $('#loc').append(group)
@@ -229,8 +231,8 @@ function schedule(){
    const cell=r.cells[0]
    const distance=document.createElement('small')
    distance.className='timeKm'
-   distance.textContent=stationKm[order[i]]
-   distance.title=distance.textContent+' from Udupi railway station'
+   distance.textContent=stayDistance[order[i]]
+   distance.title=distance.textContent+' from Golden Beach Homestay'
    cell.prepend(stopButton(d,i+1))
    cell.append(distance)
   })

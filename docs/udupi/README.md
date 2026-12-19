@@ -10,28 +10,29 @@
 
 Confirm all five train tickets and both nights near Malpe Beach before booking activities.
 
-## Distances from Udupi railway station (UD)
+## Distances from Golden Beach Homestay, Malpe
 
-These are one-way road estimates from the station. Each row starts at the same point. The boat and trekking sections are separate.
+Each distance starts at the [provisional homestay pin](https://mapcarta.com/N11496844069). Confirm the location with the host. The ferry and trekking sections are separate.
 
-| Stop | From the station |
+| Stop | One way from the stay |
 | --- | --- |
-| Sri Krishna Matha and Car Street | 3.7 km |
-| [Golden Beach Homestay](https://mapcarta.com/N11496844069) · provisional | About 10–11 km. Confirm the pin with the host. |
-| Arbi Falls area | 6.4 km |
-| Malpe harbour | 9 km |
-| Malpe Sea Walk | 9.6 km |
-| Malpe Beach and scooter pickup | About 10.6 km |
-| St Mary’s Island | 9.6–10.6 km to the Malpe launch, then a ferry |
-| Kemmannu Hanging Bridge | 13.9 km |
-| Delta Point, Kodi Bengre | 19.5 km |
+| Golden Beach Homestay | 0 km |
+| Malpe Beach and scooter pickup | 400 m |
+| St Mary’s Island | 400 m to the beach launch, then a ferry. Confirm the operating jetty. |
+| Malpe harbour | 1.3 km |
+| Malpe Sea Walk | 1.5 km |
+| Sri Krishna Matha and Car Street | 7.4 km |
+| Kemmannu Hanging Bridge | 7.9 km |
+| Udupi railway station | 10 km |
+| Delta Point, Kodi Bengre | 11.4 km |
+| Arbi Falls area | 13.3 km |
 | Kapu Lighthouse | 21.5 km |
-| Tinton Adventure Resort | 45.5–47.5 km depending on the route |
-| Kudlu Theertha | About 51 km to the approach, then a forest walk. Check the actual entry gate. |
-| Kollur jeep pickup | 73.4 km |
-| Kodachadri via Hidlumane | 95.6 km to Nittur village. Confirm the trailhead with your guide. Allow about 11 km on foot from the trailhead to the summit. |
+| Tinton Adventure Resort | 49.3 km |
+| Kudlu Theertha | About 58 km to the approach, then a forest walk. Check the actual entry gate. |
+| Kollur jeep pickup | 75.2 km |
+| Kodachadri via Hidlumane | 97.3 km to Nittur village. Confirm the trailhead with your guide. Allow about 11 km on foot from the trailhead to the summit. |
 
-Estimates use [OSRM](https://project-osrm.org/) and [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright), plus the [resort](https://tintonresorts.com/how-to-reach/) directions. Actual routes, launch points and trail access may vary.
+Estimates use [OSRM](https://project-osrm.org/) and [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Actual routes, launch points and trail access may vary.
 
 ## Friday
 
