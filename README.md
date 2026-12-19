@@ -1,18 +1,21 @@
 # Trips from Bengaluru
 
-## Udupi • Two days on the coast
+## [Udupi • Open the three-day guide](https://rajesh1215.github.io/Trips/)
 
-**5 friends · 1 hotel night · ₹7,800 each** including both sleeper trains, the island boat, parasailing and Tinton. Keep ₹8,500 to ₹9,000 each available for holiday prices. Dates and bookings are still open.
+Five friends, two nights in town and overnight trains both ways. Choose an outing for Saturday to see its map, timings and cost. Use **Copy plan link** to share your pick.
 
-**[Read the trip guide](docs/udupi/README.md)** · [Download the PDF](docs/udupi/Udupi.pdf) · [Mobile guide](https://rajesh1215.github.io/Trips/)
-
-| When | Plan |
+| Day | Where we go |
 | --- | --- |
-| Thursday night | Meet at KSR Bengaluru and take the overnight train. |
-| Friday | Freshen up at the hotel, visit Krishna Matha, sail to St Mary's Island, try parasailing at Malpe and watch sunset at Kapu. |
-| Saturday | Check out, leave bags, spend the day at Tinton and catch the 9:04 pm train. |
-| Sunday morning | Back in Bengaluru. |
+| [Friday](https://rajesh1215.github.io/Trips/?day=1) | Krishna Matha, Malpe parasailing and sunset at Kapu Lighthouse |
+| [Saturday](https://rajesh1215.github.io/Trips/?day=2) | Waterfalls, the Hidlumane to Kodachadri trek or Tinton Adventure Resort |
+| [Sunday](https://rajesh1215.github.io/Trips/?day=3) | St Mary’s Island, Malpe Sea Walk, Delta Point, Kemmannu Hanging Bridge and guided kayaking |
 
-**Pick a weekend** — 25 and 26 December 2026 or 1 and 2 January 2027. Leave Bengaluru the Thursday before. Confirm early check-in, both trains and the resort before paying for activities.
+**Estimated trip cost per person** including two nights and transport for five
 
-The [guide](docs/udupi/README.md) has tap-to-open directions, a wet-weather backup, the cost split and a packing list. Save the PDF before going offline.
+- [Waterfalls](https://rajesh1215.github.io/Trips/?day=2&sat=kudlu) • ₹8,670 for Kudlu Theertha or ₹8,070 for the shorter Arbi option
+- [Kodachadri via Hidlumane](https://rajesh1215.github.io/Trips/?day=2&sat=trek) • ₹10,582
+- [Tinton](https://rajesh1215.github.io/Trips/?day=2&sat=tinton) • ₹9,720
+
+Proposed dates are 25–27 December 2026 or 1–3 January 2027. No reservations are confirmed. Leave Thursday evening and arrive back Monday morning.
+
+[Read on GitHub](docs/udupi/README.md) · [Save the offline PDF](https://rajesh1215.github.io/Trips/udupi/Udupi.pdf)

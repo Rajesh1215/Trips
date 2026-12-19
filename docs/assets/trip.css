@@ -1,0 +1,91 @@
+:root{--fri:#087969;--sat:#b84717;--sun:#374ec2;--base:#2a3441}
+nav{z-index:1100}
+h4{font-size:20px;margin:20px 0 5px}
+.outing p{margin-top:6px}
+.screen,.actions,#plan{scroll-margin-top:70px}
+button,select{cursor:pointer;border:1px solid #cbdad5;border-radius:10px;background:white;color:#124446;line-height:1.2;font-family:inherit;font-weight:600;font-size:15px;min-height:44px;padding:8px 12px;touch-action:manipulation}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #e39f4b;outline-offset:2px}
+button[aria-pressed=true]{background:#073e46;color:white;border-color:#073e46}
+.topcost{display:inline-block;background:#ffdb9d;color:#183c41;padding:9px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+.panel{background:white;border-radius:18px;padding:26px 40px;margin:20px 0}
+.days,.categories,.variants{display:grid;gap:7px;margin:12px 0;grid-template-columns:repeat(4,1fr)}
+.days small,.categories small{display:block;font-size:12px;font-weight:500;margin-top:4px}
+.days button[data-day="1"][aria-pressed=true]{background:var(--fri)}
+.days button[data-day="2"][aria-pressed=true]{background:var(--sat)}
+.days button[data-day="3"][aria-pressed=true]{background:var(--sun)}
+.categories{grid-template-columns:repeat(3,1fr);margin:6px 0}
+.choices{background:#f0f5f1;padding:13px;border-radius:14px}
+.choices b{font-size:13px}
+.variants{grid-template-columns:1fr 1fr;margin:8px 0}
+.variants button{font-size:14px}
+.choices output{display:block;font-size:14px;font-weight:600;color:#19564d;margin:8px 0 0}
+.maphead,.tools,.actions,.legend{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0}
+.maphead strong{font-size:17px}
+#fit{flex:none;color:#075d50}
+#canvas{height:clamp(310px,49vh,510px);isolation:isolate;border-radius:13px;background:#e4efed}
+#canvas .leaflet-control-zoom a{height:44px;width:44px;line-height:44px;font-size:26px;color:#073e46}
+#canvas .leaflet-popup-content{font:14px/1.45 -apple-system,BlinkMacSystemFont,Arial,sans-serif;margin:16px 21px 15px 16px}
+#canvas .leaflet-popup-content a{display:block;padding:9px 0 2px}
+#canvas .leaflet-popup-close-button{width:32px;height:32px}
+#canvas .leaflet-control-attribution{font-size:10px}
+.legend{font-size:13px;flex-wrap:wrap;justify-content:flex-start;gap:14px}
+.legend span:before{content:"";display:inline-block;border-radius:50%;width:10px;height:10px;margin-right:5px;background:var(--fri)}
+.legend span:nth-child(2):before{background:var(--sat)}
+.legend span:nth-child(3):before{background:var(--sun)}
+.legend span:nth-child(4):before{background:var(--base)}
+label[for=loc]{font-size:13px;font-weight:600}
+select{display:block;width:100%;min-width:0;font-size:16px;margin:5px 0}
+.tools a,.actions a{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:600}
+#status{font-size:14px;overflow-wrap:anywhere;margin:0}
+#share{background:#073e46;color:#fff}
+#budget table.rates tbody tr:last-child{background:#edf5f1;color:#073e46}
+#budget .comparison tr:last-child{background:white;color:inherit}
+#budget .comparison tr.chosen{background:#073e46;color:white}
+.selection{background:#ffdfab;padding:14px;border-radius:12px;font-weight:600}
+@media screen{
+ body{padding-bottom:22px}
+ .outing[hidden],section[hidden]{display:none}
+ .actions{margin:15px 0 0;border-top:1px solid #dde8e1;padding-top:6px}
+ li{padding:9px 0 9px 34px}input{height:22px;width:22px;top:10px;cursor:pointer}
+}
+@media screen and (max-width:670px){
+ nav a{min-height:42px;display:flex;align-items:center;padding:8px;font-size:14px}
+ .panel{border-radius:0;margin:10px 0;padding:17px 14px 8px}
+ header h1{font-size:clamp(32px,9.6vw,42px)}
+ header td,header th{padding:7px 3px}header p{font-size:14px;margin:10px 0}
+ .topcost{font-size:14px}
+ .days,.categories,.variants{gap:4px}
+ .days button,.categories button,.variants button{font-size:clamp(12px,3.5vw,15px);padding:9px 2px}
+ .days small,.categories small{font-size:12px}
+ .choices{padding:9px 6px}
+ .maphead strong{font-size:15px}
+ .legend{gap:9px;font-size:12px}
+ .legend span:before{margin-right:3px;width:8px;height:8px}
+ .actions a,.tools a,#share{font-size:14px}
+ #budget .comparison thead{display:none}
+ #budget .comparison tr{display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:12px;margin:6px 0;border:1px solid #dce6e1;border-radius:10px}
+ #budget .comparison tr td{display:block;border:0;padding:2px;text-align:left;font-size:14px}
+ #budget .comparison tr td:first-child{grid-column:1/-1;font-weight:700;font-size:16px}
+ #budget .comparison tr td:nth-child(2):before{content:"Outing "}
+ #budget .comparison tr td:nth-child(3):before{content:"Food "}
+ #budget .comparison tr td:nth-child(4):before{content:"Each "}
+ #budget .comparison tr td:nth-child(5):before{content:"Five "}
+ #budget .comparison tr td:nth-child(n+4){font-weight:700}
+}
+@media print{
+ .screen,#plan{display:none!important}
+ article section[hidden],.outing[hidden]{display:block!important}
+ h4{font-size:18px;margin:15px 0 3px}
+ header h1{font-size:34px}
+ #budget .comparison tr.chosen{background:white;color:inherit}
+ #budget{padding-top:23px;font-size:13px;line-height:1.28}
+ #budget h3{font-size:27px;margin:7px 0}
+ #budget td,#budget th{font-size:12.6px;padding:4px 5px}
+ #budget th{font-size:11px}
+ #budget h2{margin:10px 0 2px}
+ #budget p{margin:7px 0}
+ #sunday,#sunday table{font-size:13.6px}
+ #sunday td{padding:7px 6px}
+ #saturday{font-size:14px}
+}
+[hidden]{display:none!important}@media print{article section[hidden],.outing[hidden]{display:block!important}}
