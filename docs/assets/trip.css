@@ -89,3 +89,89 @@ select{display:block;width:100%;min-width:0;font-size:16px;margin:5px 0}
  #saturday{font-size:14px}
 }
 [hidden]{display:none!important}@media print{article section[hidden],.outing[hidden]{display:block!important}}
+.choosehead{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.clear{font-size:13px;min-height:32px;color:#98521c;padding:5px 8px;border:0;background:none;text-decoration:underline}
+#canvas .stopPin span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:2px solid white;box-shadow:0 1px 5px #14293075;color:white;font:700 13px/1 Arial,sans-serif}
+.stopPin sup{position:absolute;right:-6px;top:-4px;color:white;font:bold 14px/16px Arial;text-align:center;border-radius:50%;background:#193336;width:16px;height:16px}
+.nearby{max-height:104px;overflow:auto;overscroll-behavior:contain}
+.nearby button{display:block;text-align:left;font-size:13px;width:100%;margin:3px 0;padding:6px 9px;min-height:38px}
+.maphint{font-size:12px;color:#4d6669;margin-top:6px}
+#first{font-size:14px;font-weight:600;color:#194f4c;margin:6px 0}
+@media screen and (max-width:999px){
+ main{width:100%}
+ header svg{max-width:170px}
+ .clear{min-height:40px}
+ .panel .tag{display:none}
+ .maphead{margin:6px 0}
+ .days{margin-top:0}
+}
+@media screen and (min-width:1000px){
+ body{--gap:clamp(14px,1.4vw,28px);--pad:clamp(20px,1.8vw,38px)}
+ main{display:grid;grid-template-columns:minmax(0,1.07fr) minmax(0,1fr);width:100%;padding:0 var(--gap);column-gap:var(--gap);align-items:start}
+ main>article{display:contents}
+ nav{grid-area:1/1/2/3;border-radius:0;margin-inline:calc(-1 * var(--gap));width:calc(100% + 2 * var(--gap));padding:8px var(--pad);gap:18px;justify-content:flex-end}
+ nav:before{content:"TRIPS   /   BENGALURU";white-space:pre;margin-right:auto;align-self:center;font-weight:700;font-size:13px;letter-spacing:2px;color:#f8d9a5}
+ header{grid-area:2/1/3/3;display:grid;grid-template-columns:1fr 1fr;column-gap:4vw;align-items:center;padding:22px var(--pad);margin:var(--gap) 0;min-height:174px}
+ header .tag,header h1,header p:first-of-type,header .topcost{grid-column:1;z-index:1}
+ header h1{margin:5px 0;font-size:clamp(36px,3.2vw,64px)}
+ header p{max-width:none;margin:0;font-size:clamp(14px,1.04vw,18px)}
+ header .topcost{width:max-content;max-width:100%;font-size:15px;padding:7px 14px;margin-top:13px}
+ header svg{left:34%;width:13%;top:50%;transform:translateY(-50%);max-height:92%}
+ header table{grid-area:1/2/4/3;margin:0}
+ header table td{font-size:clamp(14px,1.1vw,19px);font-weight:600}
+ header table th{font-size:clamp(10px,.8vw,14px)}
+ header p:last-of-type{grid-area:4/2/5/3;font-size:14px;color:#d5eeed;padding-top:6px}
+ #map{grid-area:3/1/7/2;position:sticky;top:70px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px;margin:0 0 var(--gap);padding:16px var(--pad);max-height:calc(100dvh - 82px);overflow:auto;scrollbar-width:thin}
+ #map>*{grid-column:1/-1}
+ #map>.tag,#map #read,#saturday>.choices{display:none}
+ #map .days{margin:0 0 10px}
+ .days button,.categories button{padding:7px 6px;min-height:44px}
+ .days small{display:inline;margin-left:6px}
+ .choices{padding:8px 10px}
+ .choices .categories{margin:4px 0}
+ .choices output{font-size:13px;margin:5px 0 0}
+ .maphead{margin:5px 0}
+ #fit{min-height:34px;padding:6px 12px;font-size:14px}
+ #canvas{height:clamp(300px,calc(100dvh - 475px),860px)}
+ #map:has(.variants:not([hidden])) #canvas{height:clamp(280px,calc(100dvh - 538px),790px)}
+ #map:has(.choices[hidden]) #canvas{height:clamp(340px,calc(100dvh - 345px),970px)}
+ #map .legend{grid-column:1/-1;margin:6px 0 0}
+ #map #first{margin:5px 0;font-size:13px}
+ #map .locfield{grid-column:1/2;min-width:0}
+ .locfield label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ #map .tools{grid-column:2/3;margin:0}
+ #loc{font-size:14px}
+ #plan{grid-area:3/2/4/3;height:0}
+ #friday{grid-area:4/2/5/3}
+ #saturday{grid-area:5/2/6/3}
+ #sunday{grid-area:6/2/7/3}
+ section{min-width:0;margin:0 0 var(--gap);padding:var(--pad)}
+ section h3{font-size:clamp(30px,2.35vw,46px)}
+ section,section table{font-size:clamp(15px,1.04vw,19px)}
+ section:not(#budget) td:first-child{width:clamp(88px,7.7vw,134px)}
+ section td{padding:13px 7px}
+ #budget{grid-area:7/1/8/3;display:grid;grid-template-columns:minmax(0,1.07fr) minmax(0,1fr);gap:calc(var(--pad)*2 + var(--gap))}
+ .packing h2{font:normal 34px Georgia,serif;letter-spacing:-1px;margin-top:25px}
+ .expenses td,.expenses th{padding:9px 6px}
+ .expenses th{font-size:11px}
+ #budget .comparison td{font-size:clamp(14px,1.05vw,18px)}
+ .selection{margin:16px 0}
+}
+@media screen and (min-width:1000px) and (max-width:1210px){
+ .days small{display:block;margin:2px 0 0}
+ #budget .comparison th{font-size:10px;letter-spacing:0}
+ header svg{width:11%;left:36%}
+}
+@media screen{
+ .timetablePin{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:0 4px;border:none;background:none;color:#274a4c;font-size:14px}
+ .timetablePin span{display:grid;place-items:center;background:var(--pin);color:white;border-radius:50%;font-size:13px;font-weight:700;width:25px;height:25px}
+ .timetablePin:hover span,.timetablePin:focus-visible span{box-shadow:0 0 0 3px #f2c672}
+ section:not(#budget) td:first-child{width:134px}
+ td .timetablePin{margin:-5px 5px -5px -4px;vertical-align:middle}
+ .routeLine{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+ .routeLine button{background:#f7f4ed;border-radius:20px;padding-right:9px;min-height:36px}
+}
+@media screen and (max-width:1160px){
+ section:not(#budget) td:first-child{width:85px}
+ td .timetablePin{display:flex;margin:-3px 0 2px -3px}
+}

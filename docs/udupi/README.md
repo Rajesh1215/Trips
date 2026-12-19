@@ -2,18 +2,17 @@
 
 **Five friends · Two nights · Bengaluru round trip**
 
-[Open the interactive map](https://rajesh1215.github.io/Trips/) · [Save the PDF](Udupi.pdf)
+[Open the interactive map](https://rajesh1215.github.io/Trips/udupi/) · [Save the PDF](Udupi.pdf)
 
 | Weekend | Leave Thu | Fri–Sun in Udupi | Back Mon |
 | --- | --- | --- | --- |
-| Christmas | 24 Dec | 25–27 Dec 2026 | 28 Dec |
-| New Year | 31 Dec | 1–3 Jan 2027 | 4 Jan |
+| New Year | 31 Dec 2026 | 1–3 Jan 2027 | 4 Jan |
 
-Both weekends are proposals. Confirm all five train tickets and both hotel nights before booking activities.
+Confirm all five train tickets and both hotel nights before booking activities.
 
 ## Friday
 
-### Malpe and the Kapu sunset
+### St Mary’s Island, Malpe and Kapu
 
 **Thursday night** · Meet at [KSR Bengaluru](https://www.google.com/maps/search/?api=1&query=KSR+Bengaluru+railway+station) by 5:50 pm. Take [Panchaganga Express 16595](https://www.confirmtkt.com/train-schedule/16595) at 6:50 pm. Set a 3:50 am alarm. The train stops at Udupi for only two minutes.
 
@@ -21,13 +20,15 @@ Both weekends are proposals. Confirm all five train tickets and both hotel night
 | --- | --- |
 | 4:16 am | Get off at [Udupi station](https://www.google.com/maps/search/?api=1&query=Udupi+railway+station+Indrali). Wait together. Around 5:35 am take two autos to the lodge if the rooms are confirmed. |
 | 6:00 am | [Hotel Bhavani](https://maps.app.goo.gl/rUqgw5P26rpN5SKT9). Shower, leave the big bags in the rooms and carry a daypack. |
-| 7:15 am | Walk to [Sri Krishna Matha](https://www.google.com/maps/search/?api=1&query=Sri+Krishna+Matha+Udupi). Try masala dosa and filter coffee at [Mitra Samaj](https://www.google.com/maps/search/?api=1&query=Mitra+Samaj+Car+Street+Udupi) on Car Street. |
-| 10:00 am | Head to [Malpe Beach](https://www.google.com/maps/search/?api=1&query=Malpe+Beach+Udupi). Check the parasailing queue, total price for five and whether the operator can offer a no-dip flight. |
-| 11:00 am | Try [parasailing](https://karnatakatourism.org/en/attractions/malpe-beach/) if conditions allow. Leave time for lunch, photos and a walk along the shore. Confirm Sunday’s ferry departure point. |
+| 7:00 am | Breakfast on Car Street. Visit [Krishna Matha](https://www.google.com/maps/search/?api=1&query=Sri+Krishna+Matha+Udupi) only if the queue is short. Leave by 8:10 am. |
+| 8:45 am | Check in at the operator’s confirmed [Malpe ferry point](https://www.google.com/maps/search/?api=1&query=Malpe+Beach+St+Marys+Island+Boating). Ask when all five can sail and return. |
+| 9:00 am | Take the boat to [St Mary’s Island](https://karnatakatourism.org/en/attractions/st-marys-island/). Explore the basalt columns and shell beach. Aim to be back at Malpe by 11:45 am. |
+| Noon | Lunch by [Malpe Beach](https://www.google.com/maps/search/?api=1&query=Malpe+Beach+Udupi). Check the queue and price for five. |
+| 1:00 pm | Try [parasailing](https://karnatakatourism.org/en/attractions/malpe-beach/) if conditions allow. Request a no-dip flight and confirm everyone can finish by 3:30 pm. |
 | 3:30 pm | Leave Malpe for [Kapu Lighthouse](https://www.google.com/maps/search/?api=1&query=Kaup+Lighthouse+Karnataka). Aim to arrive by 4:45 pm. Check [tower hours](https://www.udupitourism.com/explore/beaches-and-adventure/kaup-beach/) and watch sunset from the beach. |
 | 8:00 pm | Dinner in town. Confirm tomorrow’s driver and pickup time. Keep both rooms for Saturday night. |
 
-**If the sea is rough** skip parasailing. If Sunday’s ferry looks uncertain and boats are operating safely today, visit the island today instead. Pay for the boat only once.
+**If the boat runs late** skip parasailing to protect sunset at Kapu. If the sea is rough, skip both activities. Ferry times depend on conditions and queues.
 
 **Water safety** · Tell the operator if you cannot swim. Wear a fitted life jacket on boats and for water activities. Skip any ride if eligibility, equipment or conditions are unclear.
 
@@ -65,18 +66,16 @@ Leave the big bags in the rooms. The amounts below cover the whole weekend per p
 
 ## Sunday
 
-### Island, Delta Point and the backwaters
+### Sea Walk, Delta Point and the backwaters
 
 **Bags first** · A Friday 6 am check-in for two 24-hour stays means checkout by Sunday 6 am. Arrange secure storage for five bags until 7 pm before booking. Keep IDs, money and phones with you.
 
 | Time | Sunday plan |
 | --- | --- |
 | 6:00 am | Check out and get a bag receipt. If the lodge cannot store bags, try [Udupi station lockers](https://konkanrailway.com/en/node/6551). Space is limited. Confirm a fallback before leaving the hotel. |
-| 7:15 am | Breakfast on Car Street. Visit Krishna Matha if you missed it on Friday. Leave town by 8:10 am. |
-| 8:45 am | Reach the operator’s confirmed [Malpe ferry point](https://www.google.com/maps/search/?api=1&query=Malpe+Beach+St+Marys+Island+Boating). Check the return sailing before paying. |
-| 9:00 am | [St Mary’s Island](https://karnatakatourism.org/en/attractions/st-marys-island/) by boat. See the basalt columns and shell beach. Aim to return by 11:45 am. If you went Friday, enjoy a slower morning. |
-| Noon | Fish thali or vegetarian meals near [Malpe harbour](https://www.google.com/maps/search/?api=1&query=restaurants+Malpe+Harbour). |
-| 12:55 pm | Stroll along [Malpe Sea Walk](https://www.google.com/maps/search/?api=1&query=Malpe+Sea+Walk). Leave by 1:15 pm. |
+| 7:30 am | Enjoy dosa and coffee at [Mitra Samaj](https://www.google.com/maps/search/?api=1&query=Mitra+Samaj+Car+Street+Udupi). Visit Krishna Matha if you missed it on Friday. Browse Car Street and leave by 10 am. |
+| 10:45 am | Stroll along [Malpe Sea Walk](https://www.google.com/maps/search/?api=1&query=Malpe+Sea+Walk) and watch the fishing boats. Take a break in the shade before lunch. |
+| Noon | Try a fish thali or vegetarian meals near [Malpe harbour](https://www.google.com/maps/search/?api=1&query=restaurants+Malpe+Harbour). Leave by 1:15 pm. |
 | 2:05 pm | [Delta Point, Kodi Bengre](https://www.google.com/maps/search/?api=1&query=Delta+Point+Kodi+Bengre). See where the river meets the sea. Stay on shore and leave by 2:35 pm. |
 | 3:15 pm | View [Kemmannu Hanging Bridge](https://www.google.com/maps/search/?api=1&query=Kemmannu+Hanging+Bridge+Thonse) from the bank. The [bridge is reported closed to walkers](https://exploreudupi.com/attractions/hanging-bridge-kemmannu/). Try guided tandem kayaking nearby if the tide and operator allow. |
 | 4:30 pm | Leave Kemmannu. Collect all five bags by 6:20 pm. Get dinner to go and leave for the station by 7:10 pm. |
@@ -117,7 +116,7 @@ These are estimates for five. Pick one Saturday row below and pay only for activ
 
 ## Before we go
 
-- [ ] **Trains** — Pick a weekend and check five berths both ways on [IRCTC](https://www.irctc.co.in/nget/train-search).
+- [ ] **Trains** — Check five berths both ways on [IRCTC](https://www.irctc.co.in/nget/train-search).
 - [ ] **Rooms** — Call [Hotel Bhavani](https://www.hotelbhavaniudupi.in/) on 0820-2526980. Confirm a double and triple for two nights, 6 am arrival, Sunday bag storage and the holiday price. Keep a refundable backup.
 - [ ] **Driver** — Confirm three days of pickups, waiting, luggage space, parking and Sunday station drop.
 - [ ] **Activities** — Agree on one Saturday plan. Confirm access, permits, guides, tides, ferry and prices.
